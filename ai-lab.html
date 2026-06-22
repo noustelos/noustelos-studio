@@ -2,12 +2,14 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <script>(function(){try{if(localStorage.getItem('siteLanguage')==='gr')document.documentElement.lang='el';}catch(e){}})()</script>
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <meta name="description" content="AI Lab by Noustelos Studio. Custom AI personas, knowledge integration and ready-to-deploy chat spaces for brands, researchers and small businesses." />
   <meta name="robots" content="index, follow, max-image-preview:large" />
   <meta name="theme-color" content="#ffffff" />
   <link rel="canonical" href="https://noustelos.gr/ai-lab.html" />
+  <link rel="alternate" hreflang="en" href="https://noustelos.gr/ai-lab.html" />
+  <link rel="alternate" hreflang="el" href="https://noustelos.gr/ai-lab-el.html" />
+  <link rel="alternate" hreflang="x-default" href="https://noustelos.gr/ai-lab.html" />
 
   <!-- Social / Open Graph -->
   <meta property="og:type" content="website" />
@@ -178,15 +180,15 @@
       </button>
 
       <ul class="menu" id="site-menu">
-        <li><a href="/index.html#work" data-ai-i18n="nav.work">Work</a></li>
-        <li><a href="/index.html#services" data-ai-i18n="nav.services">Services</a></li>
-        <li><a href="/index.html#about" data-ai-i18n="nav.about">About</a></li>
+        <li><a href="/index.html#work">Work</a></li>
+        <li><a href="/index.html#services">Services</a></li>
+        <li><a href="/index.html#about">About</a></li>
         <li><a href="/ai-lab.html" aria-current="page">AI Lab</a></li>
-        <li><a href="/index.html#contact" data-ai-i18n="nav.contact">Contact</a></li>
+        <li><a href="/index.html#contact">Contact</a></li>
       </ul>
 
-      <button class="lang-toggle" type="button" aria-label="Switch language" data-ai-i18n-attr="aria-label:lang.switchAria">
-        <span data-lang-option="en">EN</span>
+      <button class="lang-toggle" type="button" aria-label="Switch language">
+        <span data-lang-option="en" class="is-active">EN</span>
         <span class="lang-divider">/</span>
         <span data-lang-option="gr">GR</span>
       </button>
@@ -203,11 +205,11 @@
     <div class="ai-lab-bands">
       <section class="ai-lab-desc-strip" aria-label="AI Lab description">
         <div class="container ai-lab-desc-inner">
-          <p class="launch-kicker" data-ai-i18n="desc.kicker">AI Lab</p>
+          <p class="launch-kicker">AI Lab</p>
           <div class="ai-lab-desc-copy">
-            <p data-ai-i18n="desc.line1">Agentic AI platforms built for professional use.</p>
-            <p data-ai-i18n="desc.line2">Real-time data. Intelligent routing. Closed-loop workflows.</p>
-            <p class="ai-lab-desc-live" data-ai-i18n="desc.live">Currently live: AskSantorini.ai</p>
+            <p>Agentic AI platforms built for professional use.</p>
+            <p>Real-time data. Intelligent routing. Closed-loop workflows.</p>
+            <p class="ai-lab-desc-live">Currently live: AskSantorini.ai</p>
           </div>
         </div>
       </section>
@@ -215,30 +217,30 @@
 
     <section class="container ai-lab-wrap ai-lab-projects" aria-labelledby="lab-projects-title">
       <div class="section-heading">
-        <h2 id="lab-projects-title" data-ai-i18n="cards.title">Projects</h2>
+        <h2 id="lab-projects-title">Projects</h2>
       </div>
 
       <div class="projects-grid">
         <article class="project-card project-card-featured">
           <div class="card-content">
-            <span class="work-status-label" data-ai-i18n="cards.ask.label">Live in production</span>
+            <span class="work-status-label">Live in production</span>
             <h3><a href="https://asksantorini.ai" target="_blank" rel="noopener noreferrer">AskSantorini.ai</a></h3>
-            <p data-ai-i18n="cards.ask.desc">An edge-native AI travel concierge for Santorini — source-grounded answers backed by a real affiliate booking engine, running serverless on Cloudflare Workers, D1, KV and Gemini with Search Grounding.</p>
+            <p>An edge-native AI travel concierge for Santorini — source-grounded answers backed by a real affiliate booking engine, running serverless on Cloudflare Workers, D1, KV and Gemini with Search Grounding.</p>
             <div class="card-ctas">
-              <a class="button button-primary" href="https://asksantorini.ai" target="_blank" rel="noopener noreferrer" data-ai-i18n="cards.ask.live">Visit Site</a>
-              <a class="button button-secondary" href="/asksantorini-details.html" data-ai-i18n="cards.ask.details">Project Details</a>
+              <a class="button button-primary" href="https://asksantorini.ai" target="_blank" rel="noopener noreferrer">Visit Site</a>
+              <a class="button button-secondary" href="/asksantorini-details.html">Project Details</a>
             </div>
           </div>
         </article>
 
         <article class="project-card">
           <div class="card-content">
-            <span class="work-status-label" data-ai-i18n="cards.artifact.label">Experiment</span>
+            <span class="work-status-label">Experiment</span>
             <h3><a href="/secret-artifact/" target="_blank" rel="noopener noreferrer">The Artifact</a></h3>
-            <p data-ai-i18n="cards.artifact.desc">An experimental two-voice AI chat playground — switchable personas, a live persona tuner, voice and streaming, on a stateless Cloudflare Worker in front of Google's Gemma model.</p>
+            <p>An experimental two-voice AI chat playground — switchable personas, a live persona tuner, voice and streaming, on a stateless Cloudflare Worker in front of Google's Gemma model.</p>
             <div class="card-ctas">
-              <a class="button button-primary" href="/secret-artifact/" target="_blank" rel="noopener noreferrer" data-ai-i18n="cards.artifact.open">Open Chat</a>
-              <a class="button button-secondary" href="/artifact-details.html" data-ai-i18n="cards.artifact.details">Project Details</a>
+              <a class="button button-primary" href="/secret-artifact/" target="_blank" rel="noopener noreferrer">Open Chat</a>
+              <a class="button button-secondary" href="/artifact-details.html">Project Details</a>
             </div>
           </div>
         </article>
@@ -252,126 +254,15 @@
       var menu = document.querySelector('#site-menu');
       var langToggle = document.querySelector('.lang-toggle');
 
-      var translations = {
-        en: {
-          meta: {
-            title: 'AI Lab | Noustelos Studio',
-            description: 'AI Lab by Noustelos Studio. Custom AI personas, knowledge integration and ready-to-deploy chat spaces for brands, researchers and small businesses.'
-          },
-          nav: { work: 'Work', services: 'Services', about: 'About', contact: 'Contact' },
-          lang: { switchAria: 'Switch language' },
-          desc: {
-            kicker: 'AI Lab',
-            line1: 'Agentic AI platforms built for professional use.',
-            line2: 'Real-time data. Intelligent routing. Closed-loop workflows.',
-            live: 'Currently live: AskSantorini.ai'
-          },
-          cards: {
-            title: 'Projects',
-            ask: {
-              label: 'Live in production',
-              desc: 'An edge-native AI travel concierge for Santorini — source-grounded answers backed by a real affiliate booking engine, running serverless on Cloudflare Workers, D1, KV and Gemini with Search Grounding.',
-              live: 'Visit Site',
-              details: 'Project Details'
-            },
-            artifact: {
-              label: 'Experiment',
-              desc: "An experimental two-voice AI chat playground — switchable personas, a live persona tuner, voice and streaming, on a stateless Cloudflare Worker in front of Google's Gemma model.",
-              open: 'Open Chat',
-              details: 'Project Details'
-            }
-          }
-        },
-        gr: {
-          meta: {
-            title: 'AI Lab | Noustelos Studio',
-            description: 'Το AI Lab του Noustelos Studio δημιουργεί custom AI personas, knowledge integration και έτοιμα chat spaces για brands, ερευνητές και μικρές επιχειρήσεις.'
-          },
-          nav: { work: 'Portfolio', services: 'Υπηρεσίες', about: 'Σχετικά', contact: 'Επικοινωνία' },
-          lang: { switchAria: 'Αλλαγή γλώσσας' },
-          desc: {
-            kicker: 'AI Lab',
-            line1: 'Σχεδιάζουμε και αναπτύσσουμε agentic AI platforms για επαγγελματική χρήση.',
-            line2: 'Συστήματα που αποφασίζουν, δρουν και παράγουν μετρήσιμα αποτελέσματα.',
-            live: 'Ήδη σε παραγωγή: AskSantorini.ai'
-          },
-          cards: {
-            title: 'Έργα',
-            ask: {
-              label: 'Σε παραγωγή',
-              desc: 'Ένας edge-native AI travel concierge για τη Σαντορίνη — source-grounded απαντήσεις με πραγματικό affiliate σύστημα κρατήσεων, serverless πάνω σε Cloudflare Workers, D1, KV και Gemini με Search Grounding.',
-              live: 'Επίσκεψη',
-              details: 'Λεπτομέρειες Project'
-            },
-            artifact: {
-              label: 'Πείραμα',
-              desc: 'Ένα πειραματικό AI chat playground με δύο φωνές — εναλλασσόμενες personas, live persona tuner, φωνή και streaming, πάνω σε stateless Cloudflare Worker μπροστά από το μοντέλο Gemma της Google.',
-              open: 'Άνοιγμα',
-              details: 'Λεπτομέρειες Project'
-            }
-          }
-        }
-      };
-
       var safeStorage = {
-        get: function (key) { try { return localStorage.getItem(key); } catch (_e) { return null; } },
         set: function (key, value) { try { localStorage.setItem(key, value); } catch (_e) {} }
       };
-
-      var getNestedValue = function (obj, path) {
-        return path.split('.').reduce(function (acc, key) {
-          return acc && acc[key] !== undefined ? acc[key] : null;
-        }, obj);
-      };
-
-      var currentLanguage = 'en';
-
-      var applyLanguage = function (lang) {
-        currentLanguage = translations[lang] ? lang : 'en';
-        var langContent = translations[currentLanguage];
-
-        document.documentElement.lang = currentLanguage === 'gr' ? 'el' : 'en';
-        document.title = langContent.meta.title;
-
-        var description = document.querySelector('meta[name="description"]');
-        if (description) { description.setAttribute('content', langContent.meta.description); }
-
-        document.querySelectorAll('[data-ai-i18n]').forEach(function (element) {
-          var key = element.getAttribute('data-ai-i18n');
-          var value = getNestedValue(langContent, key);
-          if (typeof value === 'string') { element.textContent = value; }
-        });
-
-        document.querySelectorAll('[data-ai-i18n-attr]').forEach(function (element) {
-          element.getAttribute('data-ai-i18n-attr').split(';').map(function (entry) { return entry.trim(); }).filter(Boolean).forEach(function (mapping) {
-            var parts = mapping.split(':').map(function (part) { return part.trim(); });
-            var value = getNestedValue(langContent, parts[1]);
-            if (parts[0] && typeof value === 'string') { element.setAttribute(parts[0], value); }
-          });
-        });
-
-        if (langToggle) {
-          langToggle.querySelectorAll('[data-lang-option]').forEach(function (option) {
-            option.classList.toggle('is-active', option.getAttribute('data-lang-option') === currentLanguage);
-          });
-        }
-
-        safeStorage.set('siteLanguage', currentLanguage);
-      };
-
-      var preferredLanguage = (function () {
-        var storedLang = safeStorage.get('siteLanguage');
-        return storedLang === 'gr' || storedLang === 'en' ? storedLang : 'en';
-      })();
-
-      applyLanguage(preferredLanguage);
 
       if (navToggle && menu) {
         navToggle.addEventListener('click', function () {
           var isOpen = menu.classList.toggle('open');
           navToggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
         });
-
         menu.querySelectorAll('a').forEach(function (link) {
           link.addEventListener('click', function () {
             menu.classList.remove('open');
@@ -380,9 +271,11 @@
         });
       }
 
+      // Single-language page: the toggle switches to the Greek version.
       if (langToggle) {
         langToggle.addEventListener('click', function () {
-          applyLanguage(currentLanguage === 'en' ? 'gr' : 'en');
+          safeStorage.set('siteLanguage', 'gr');
+          window.location.href = '/ai-lab-el.html';
         });
       }
     })();
