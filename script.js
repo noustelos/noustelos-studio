@@ -110,6 +110,10 @@ const translations = {
         details: 'Project Details',
         detailsHref: '/asksantorini-details.html'
       },
+      milai24: {
+        label: 'In development',
+        desc: 'An AI phone receptionist for Greek businesses. Mila answers every call on the live demo line, notes what the caller asked for and emails the owner a summary — tested end to end. SMS alerts and the first client setups are still in development.'
+      },
       askCarnivoresPortal: {
         label: 'Live · v1',
         details: 'Project Details',
@@ -310,6 +314,10 @@ const translations = {
         secondary: 'Χτισμένο ως γρήγορο, premium MVP με καθαρή κατεύθυνση προς affiliate tours, τοπικές συνεργασίες και hotel concierge εργαλεία.',
         details: 'Λεπτομέρειες Project',
         detailsHref: '/asksantorini-details-el.html'
+      },
+      milai24: {
+        label: 'Σε εξέλιξη',
+        desc: 'Ψηφιακός γραμματέας τηλεφώνου με AI για ελληνικές επιχειρήσεις. Η Mila απαντά σε κάθε κλήση στη γραμμή demo, καταγράφει τι ζήτησε ο καλών και στέλνει στον ιδιοκτήτη σύνοψη με email — δοκιμασμένο από άκρη σε άκρη. Οι ειδοποιήσεις με SMS και τα πρώτα στησίματα σε πελάτες είναι ακόμα σε εξέλιξη.'
       },
       askCarnivoresPortal: {
         label: 'Live · v1',
