@@ -112,7 +112,7 @@ const translations = {
       },
       milai24: {
         label: 'In development',
-        desc: 'An AI phone receptionist for Greek businesses. Mila answers every call on the live demo line, notes what the caller asked for and emails the owner a summary — tested end to end. SMS alerts and the first client setups are still in development.'
+        desc: 'An AI phone receptionist for Greek businesses. Mila answers every call on the live demo line, notes what the caller asked for and emails the owner a summary — tested end to end.'
       },
       askCarnivoresPortal: {
         label: 'Live · v1',
@@ -317,7 +317,7 @@ const translations = {
       },
       milai24: {
         label: 'Σε εξέλιξη',
-        desc: 'Ψηφιακός γραμματέας τηλεφώνου με AI για ελληνικές επιχειρήσεις. Η Mila απαντά σε κάθε κλήση στη γραμμή demo, καταγράφει τι ζήτησε ο καλών και στέλνει στον ιδιοκτήτη σύνοψη με email — δοκιμασμένο από άκρη σε άκρη. Οι ειδοποιήσεις με SMS και τα πρώτα στησίματα σε πελάτες είναι ακόμα σε εξέλιξη.'
+        desc: 'Ψηφιακός γραμματέας τηλεφώνου με AI για ελληνικές επιχειρήσεις. Η Mila απαντά σε κάθε κλήση στη γραμμή demo, καταγράφει τι ζήτησε ο καλών και στέλνει στον ιδιοκτήτη σύνοψη με email — δοκιμασμένο από άκρη σε άκρη.'
       },
       askCarnivoresPortal: {
         label: 'Live · v1',
