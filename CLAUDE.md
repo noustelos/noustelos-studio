@@ -105,6 +105,13 @@ copy outruns reality, propose a corrected version that stays just as persuasive.
   `askcarnivores.com` → `github.com/noustelos/ask-CARNIVORES`; `askcarnivore.com` →
   `github.com/noustelos/askCarnivore-Ai`. Never describe one as a page or feature of
   the other, and never merge the two cards.
+- **milAI24.gr = IN DEVELOPMENT (2026-11).** An AI phone receptionist (persona: Mila)
+  on its own domain, repo and Cloudflare Pages project — siloed from this site. LIVE
+  today: a demo line where Mila answers in Greek, notes the request and EMAILS the
+  owner a summary (tested end to end). NOT live: SMS alerts, any client deployment.
+  It never books appointments, by design. Work card label = `In development`; do not
+  promote to `Live` until a first client runs on it, and never claim SMS until the
+  owner confirms it ships. No phone number, prices or provider names in site copy.
 
 ## The Artifact — architecture
 
