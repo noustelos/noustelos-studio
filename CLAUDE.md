@@ -937,6 +937,11 @@ this? contact" CTA in the reports is a recommended follow-up (not yet added).
 - The Worker uses `wrangler`, **not** a git-connected Cloudflare Pages build (a
   repo-root build scans `node_modules` >25MB and fails).
 - Memory is per-device (localStorage), not synced across devices.
+- **Μην κάνεις poll ένα cache-busted URL (`?v=…`) πριν βγει live το αρχείο που του
+  αντιστοιχεί** — η Cloudflare κρατά την παλιά απάντηση κάτω από αυτό ακριβώς το
+  κλειδί για 4 ώρες (`max-age=14400`), οπότε το νέο `?v=` γεννιέται ήδη stale και ο
+  μόνος τρόπος να το ξεκολλήσεις είναι purge ή άλλο ένα bump. Για να περιμένεις
+  deploy, κάνε poll με **τυχαίο** query (`?cb=$RANDOM`), ποτέ με το κανονικό `?v=`.
 
 ## Artifact is now public-but-gated (history + what's still parked)
 **Update:** the Artifact IS now reachable by the public — linked from `index.html`
