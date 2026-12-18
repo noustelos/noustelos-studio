@@ -7,3 +7,7 @@ node_modules/
 **/node_modules/
 .wrangler/
 **/.wrangler/
+
+# Local-only project notes: internal context (unannounced projects, owner decisions).
+# Was tracked and served publicly at /CLAUDE.md on GitHub Pages — keep it out of git.
+CLAUDE.md
