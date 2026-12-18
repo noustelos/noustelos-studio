@@ -20,7 +20,32 @@
   --grid-gap: clamp(1.25rem, 3.5vw, 2.5rem);
   --content-text-size: 18px;
   --radius: 3px; /* global corner radius — sharp/editorial; was 12px */
-  --shadow-soft: 0 8px 24px rgba(17, 17, 17, 0.07);
+  --shadow-soft: 0 8px 24px rgba(var(--shadow-rgb), 0.07);
+
+  /* Theme tokens — every colour that used to be hard-coded lives here so the
+     dark block below can swap them. Light values == the previous literals. */
+  --ink-rgb: 17, 17, 17; /* tints/selection/focus washes (flips to light ink in dark) */
+  --shadow-rgb: 17, 17, 17;
+  --on-cta: #ffffff; /* text on a --cta surface */
+  --cta-wash: rgba(41, 50, 63, 0.06);
+  --frame: #29323f; /* scanner/panel frames (== --cta in light) */
+  --focus-ring: rgba(41, 50, 63, 0.12);
+  --header-bg: rgba(255, 255, 255, 0.82);
+  --float-bg: rgba(255, 255, 255, 0.97); /* cookie banner, chat header */
+  --card-bg: linear-gradient(145deg, #ffffff 0%, #f8f8f8 100%);
+  --card-bg-featured: linear-gradient(145deg, #ffffff 0%, #f4f5f5 100%);
+  --card-bg-highlight: linear-gradient(145deg, #ffffff 0%, #f6f6f6 100%);
+  --field-bg: #ffffff;
+  --field-bg-warm: #fffdf8;
+  --tint: rgba(0, 0, 0, 0.02);
+  --tint-faint: rgba(0, 0, 0, 0.015);
+  --lab-link: rgba(40, 100, 40, 0.9);
+  --ok: #2f6f4f;
+  --warn: #c2792b;
+  --bad: #b4453a;
+  --err-text: #8f372d;
+  --err-border: #d8b4ad;
+  --err-bg: rgba(180, 69, 58, 0.06);
 }
 
 /* Base styles */
@@ -42,7 +67,7 @@ html {
 button,
 a,
 [role="button"] {
-  -webkit-tap-highlight-color: rgba(17, 17, 17, 0.08);
+  -webkit-tap-highlight-color: rgba(var(--ink-rgb), 0.08);
 }
 
 /* Prevent accidental text selection/callouts on touch controls */
@@ -60,7 +85,7 @@ button,
 }
 
 ::selection {
-  background: rgba(17, 17, 17, 0.1);
+  background: rgba(var(--ink-rgb), 0.1);
   color: var(--text-primary);
 }
 
@@ -153,7 +178,7 @@ h3,
   position: sticky;
   top: 0;
   z-index: 1000;
-  background: rgba(255, 255, 255, 0.82);
+  background: var(--header-bg);
   backdrop-filter: blur(20px) saturate(160%);
   -webkit-backdrop-filter: blur(20px) saturate(160%);
   border-bottom: 1px solid var(--line);
@@ -352,7 +377,7 @@ h3,
 
 .hero {
   padding: clamp(100px, 14vw, 180px) 0 clamp(60px, 13vw, 170px);
-  background: radial-gradient(ellipse 80% 55% at 50% -5%, rgba(17, 17, 17, 0.045) 0%, transparent 70%);
+  background: radial-gradient(ellipse 80% 55% at 50% -5%, rgba(var(--ink-rgb), 0.045) 0%, transparent 70%);
   overflow: hidden; /* lets the /> mark bleed off the right edge without horizontal scroll */
 }
 
@@ -591,15 +616,15 @@ h1 {
   gap: 0.48rem;
   min-height: 3.15rem;
   padding: 0.78rem 1.05rem;
-  border: 1px solid rgba(17, 17, 17, 0.12);
+  border: 1px solid rgba(var(--ink-rgb), 0.12);
   border-radius: var(--radius);
   background: var(--cta);
-  color: #ffffff;
+  color: var(--on-cta);
   font-family: "Space Grotesk", sans-serif;
   font-size: 14px;
   font-weight: 600;
   letter-spacing: 0.01em;
-  box-shadow: 0 14px 34px rgba(17, 17, 17, 0.22);
+  box-shadow: 0 14px 34px rgba(var(--shadow-rgb), 0.22);
   cursor: pointer;
   transition: transform 150ms ease, box-shadow 150ms ease, background-color 150ms ease;
 }
@@ -612,7 +637,7 @@ h1 {
 .ai-chat-button:focus-visible {
   background: var(--cta-hover);
   transform: translateY(-2px);
-  box-shadow: 0 18px 40px rgba(17, 17, 17, 0.25);
+  box-shadow: 0 18px 40px rgba(var(--shadow-rgb), 0.25);
 }
 
 .ai-chat-button:focus-visible {
@@ -636,7 +661,7 @@ h1 {
 .chat-page-header {
   padding: max(1rem, env(safe-area-inset-top)) max(1rem, env(safe-area-inset-right)) 0 max(1rem, env(safe-area-inset-left));
   border-bottom: 1px solid var(--line);
-  background: rgba(255, 255, 255, 0.96);
+  background: var(--float-bg);
 }
 
 .chat-page-header-inner {
@@ -805,7 +830,7 @@ h1 {
   width: 100%;
   border: 1px solid var(--line);
   border-radius: var(--radius);
-  background: #fff;
+  background: var(--field-bg);
   color: var(--text-primary);
   padding: 0.65rem 0.75rem;
   font-family: inherit;
@@ -821,8 +846,8 @@ h1 {
 .contact-form input:focus,
 .contact-form textarea:focus {
   outline: none;
-  border-color: rgba(17, 17, 17, 0.4);
-  box-shadow: 0 0 0 3px rgba(17, 17, 17, 0.06);
+  border-color: rgba(var(--ink-rgb), 0.4);
+  box-shadow: 0 0 0 3px rgba(var(--ink-rgb), 0.06);
 }
 
 .contact-form input.is-invalid,
@@ -926,8 +951,8 @@ h1 {
 .button-primary {
   background: var(--cta);
   border-color: var(--cta);
-  color: #ffffff;
-  box-shadow: 0 4px 14px rgba(17, 17, 17, 0.22);
+  color: var(--on-cta);
+  box-shadow: 0 4px 14px rgba(var(--shadow-rgb), 0.22);
 }
 
 .button-primary:hover,
@@ -952,7 +977,7 @@ h1 {
 .launch-strip .button-link:focus-visible {
   border-color: var(--cta);
   color: var(--cta);
-  background: rgba(41, 50, 63, 0.06);
+  background: var(--cta-wash);
   opacity: 1;
 }
 
@@ -982,7 +1007,7 @@ h1 {
 /* Card system for work and services */
 .project-card,
 .service-card {
-  background: linear-gradient(145deg, #ffffff 0%, #f8f8f8 100%);
+  background: var(--card-bg);
   border: 1px solid var(--line);
   border-radius: var(--radius);
 }
@@ -999,11 +1024,11 @@ h1 {
 .project-card:focus-within {
   transform: translateY(-4px);
   border-color: rgba(115, 123, 133, 0.35);
-  box-shadow: 0 14px 34px rgba(17, 17, 17, 0.1);
+  box-shadow: 0 14px 34px rgba(var(--shadow-rgb), 0.1);
 }
 
 .project-card-featured {
-  background: linear-gradient(145deg, #ffffff 0%, #f4f5f5 100%);
+  background: var(--card-bg-featured);
   border-color: rgba(96, 103, 113, 0.22);
 }
 
@@ -1014,7 +1039,7 @@ h1 {
 .service-card:hover,
 .service-card:focus-within {
   border-color: rgba(115, 123, 133, 0.35);
-  box-shadow: 0 8px 22px rgba(17, 17, 17, 0.07);
+  box-shadow: 0 8px 22px rgba(var(--shadow-rgb), 0.07);
 }
 
 .card-content,
@@ -1085,7 +1110,7 @@ h3 {
   align-items: flex-start;
   gap: 0.15rem;
   border-style: solid;
-  background: linear-gradient(145deg, #ffffff 0%, #f6f6f6 100%);
+  background: var(--card-bg-highlight);
 }
 
 .service-card-highlight .button-link {
@@ -1114,7 +1139,7 @@ h3 {
   letter-spacing: 0.08em;
   text-transform: uppercase;
   color: var(--text-secondary);
-  background: rgba(0, 0, 0, 0.02);
+  background: var(--tint);
 }
 
 /* ============================================================
@@ -1582,7 +1607,7 @@ h3 {
 .lab-link:hover,
 .lab-link:focus-visible {
   opacity: 1;
-  color: rgba(40, 100, 40, 0.9);
+  color: var(--lab-link);
   text-shadow: 0 0 10px rgba(40, 100, 40, 0.25);
 }
 
@@ -1634,8 +1659,8 @@ h3 {
   padding: 0.85rem;
   border: 1px solid var(--line);
   border-radius: var(--radius);
-  background: rgba(255, 255, 255, 0.97);
-  box-shadow: 0 10px 30px rgba(17, 17, 17, 0.12);
+  background: var(--float-bg);
+  box-shadow: 0 10px 30px rgba(var(--shadow-rgb), 0.12);
 }
 
 .cookie-banner p {
@@ -2018,4 +2043,57 @@ h3 {
 .stack-mode-chip,
 .spot-meta-pill {
   font-size: clamp(13px, 1.8vw, 16px) !important;
+}
+
+/* ============================================================
+   Dark theme — follows the OS (prefers-color-scheme), no toggle.
+   Same warm-paper idea as the light theme, inverted: a warm near-black
+   ground, warm off-white ink, hairlines instead of fills. Everything is
+   done by swapping the tokens declared in :root above — no component
+   rules are repeated here. Pages that must stay light (the lab
+   experiments) opt out with <html data-theme="light">.
+   ============================================================ */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+
+    --bg: #1f1d1a; /* warm near-black — paper's dark twin */
+    --text-primary: #ece6da; /* warm off-white (≈14:1 on --bg) */
+    --text-secondary: #b3aa9b; /* ≈7.5:1 on --bg */
+    --cta: #dfe4ec; /* the graphite CTA flips to a light ink… */
+    --cta-hover: #f1f4f8;
+    --on-cta: #1b212b; /* …and its label to graphite */
+    --accent: #7ba3ff;
+    --glass-gray-bg: rgba(164, 170, 179, 0.14);
+    --glass-gray-bg-hover: rgba(164, 170, 179, 0.22);
+    --glass-gray-border: rgba(255, 255, 255, 0.12);
+    --glass-gray-text: #a39d92;
+    --hero-mark: #a39886; /* the /> watermark — lighter taupe, same ghosted feel */
+    --hero-mark-alpha: 0.16;
+    --surface-light: #2a2723;
+    --line: #3a362f;
+    --shadow-soft: 0 8px 24px rgba(var(--shadow-rgb), 0.35);
+
+    --ink-rgb: 236, 230, 218;
+    --shadow-rgb: 0, 0, 0;
+    --cta-wash: rgba(223, 228, 236, 0.08);
+    --frame: #4a463d; /* panel frames: muted hairline, not the light CTA ink */
+    --focus-ring: rgba(223, 228, 236, 0.22);
+    --header-bg: rgba(31, 29, 26, 0.82);
+    --float-bg: rgba(36, 34, 30, 0.97);
+    --card-bg: linear-gradient(145deg, #292622 0%, #24221e 100%);
+    --card-bg-featured: linear-gradient(145deg, #2d2a25 0%, #272420 100%);
+    --card-bg-highlight: linear-gradient(145deg, #292622 0%, #25221f 100%);
+    --field-bg: #2a2723;
+    --field-bg-warm: #2a2723;
+    --tint: rgba(255, 255, 255, 0.04);
+    --tint-faint: rgba(255, 255, 255, 0.03);
+    --lab-link: #8fd19a;
+    --ok: #6fc08f;
+    --warn: #e0a05a;
+    --bad: #e2766b;
+    --err-text: #f0a79e;
+    --err-border: #6b3a34;
+    --err-bg: rgba(226, 118, 107, 0.12);
+  }
 }

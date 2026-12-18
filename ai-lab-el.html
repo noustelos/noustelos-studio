@@ -5,7 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <meta name="description" content="Το AI Lab του Noustelos Studio δημιουργεί custom AI personas, knowledge integration και έτοιμα chat spaces για brands, ερευνητές και μικρές επιχειρήσεις." />
   <meta name="robots" content="index, follow, max-image-preview:large" />
-  <meta name="theme-color" content="#ffffff" />
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#1f1d1a" media="(prefers-color-scheme: dark)" />
   <link rel="canonical" href="https://noustelos.gr/ai-lab-el.html" />
   <link rel="alternate" hreflang="el" href="https://noustelos.gr/ai-lab-el.html" />
   <link rel="alternate" hreflang="en" href="https://noustelos.gr/ai-lab.html" />
@@ -38,7 +39,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.min.css?v=20260707" />
+  <link rel="stylesheet" href="styles.min.css?v=20261218" />
 
   <style>
     .ai-lab-main {
@@ -94,7 +95,7 @@
 
     .ai-lab-desc-strip {
       border-block: 1px solid var(--line);
-      background: linear-gradient(90deg, rgba(17, 17, 17, 0.02), rgba(255, 255, 255, 0.92) 54%, rgba(17, 17, 17, 0.025));
+      background: linear-gradient(90deg, rgba(var(--ink-rgb), 0.02), var(--header-bg) 54%, rgba(var(--ink-rgb), 0.025));
     }
 
     .ai-lab-desc-inner {

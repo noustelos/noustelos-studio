@@ -5,7 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <meta name="description" content="An experimental AI-powered product audit tool by Noustelos Studio that evaluates whether a digital project has the structure, market logic and technical shape to become SaaS." />
   <meta name="robots" content="index, follow, max-image-preview:large" />
-  <meta name="theme-color" content="#f7f4ee" />
+  <meta name="theme-color" content="#f7f4ee" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#1f1d1a" media="(prefers-color-scheme: dark)" />
   <link rel="canonical" href="https://noustelos.gr/saas-scanner.html" />
 
   <!-- Social / Open Graph -->
@@ -34,7 +35,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.min.css?v=20260707" />
+  <link rel="stylesheet" href="styles.min.css?v=20261218" />
 
   <script type="application/ld+json">
   {
@@ -117,8 +118,8 @@
     /* Card shell shared by the form, the gate and every result panel.
        Outlined in the homepage CTA anthracite for one consistent frame. */
     .scanner-panel {
-      background: #fffdf8;
-      border: 1px solid var(--cta);
+      background: var(--field-bg-warm);
+      border: 1px solid var(--frame);
       border-radius: var(--radius);
       box-shadow: var(--shadow-soft);
       padding: clamp(1.3rem, 3.5vw, 2rem);
@@ -174,7 +175,7 @@
       font-size: 1rem;
       color: var(--text-primary);
       background: var(--bg);
-      border: 1px solid var(--cta);
+      border: 1px solid var(--frame);
       border-radius: var(--radius);
       padding: 0.7rem 0.85rem;
       transition: border-color 150ms ease, box-shadow 150ms ease;
@@ -185,7 +186,7 @@
     .scanner-select:focus {
       outline: none;
       border-color: var(--cta);
-      box-shadow: 0 0 0 3px rgba(41, 50, 63, 0.12);
+      box-shadow: 0 0 0 3px var(--focus-ring);
     }
     .scanner-select { appearance: none; cursor: pointer; }
 
@@ -217,10 +218,10 @@
     .scanner-error {
       margin: 0;
       padding: 0.7rem 0.9rem;
-      border: 1px solid #d8b4ad;
+      border: 1px solid var(--err-border);
       border-radius: var(--radius);
-      background: rgba(180, 69, 58, 0.06);
-      color: #8f372d;
+      background: var(--err-bg);
+      color: var(--err-text);
       font-size: 0.92rem;
       line-height: 1.5;
     }
@@ -252,7 +253,7 @@
       letter-spacing: 0.06em;
       text-transform: uppercase;
       color: var(--cta);
-      border: 1px solid var(--cta);
+      border: 1px solid var(--frame);
       border-radius: 999px;
       padding: 0.15rem 0.55rem;
     }
@@ -315,9 +316,9 @@
       flex: 0 0 auto;
     }
     .result-block.is-strengths h3::before { background: #4d8a4a; }
-    .result-block.is-risks h3::before { background: #b4453a; }
-    .result-block.is-gaps h3::before { background: #c2792b; }
-    .result-block.is-money h3::before { background: #2f6f4f; }
+    .result-block.is-risks h3::before { background: var(--bad); }
+    .result-block.is-gaps h3::before { background: var(--warn); }
+    .result-block.is-money h3::before { background: var(--ok); }
 
     .result-block ul,
     .result-block ol { margin: 0; padding-left: 1.15rem; display: grid; gap: 0.45rem; }
@@ -375,7 +376,7 @@
 
     .scanner-disclaimer {
       border: 1px dashed var(--line);
-      background: rgba(0, 0, 0, 0.015);
+      background: var(--tint-faint);
       border-radius: var(--radius);
       padding: clamp(1rem, 3vw, 1.4rem);
       display: grid;
@@ -764,11 +765,11 @@
       }
 
       var SCORE_COLORS = [
-        { max: 30, c: '#b4453a' },
-        { max: 55, c: '#c2792b' },
+        { max: 30, c: 'var(--bad)' },
+        { max: 55, c: 'var(--warn)' },
         { max: 75, c: '#b59a2b' },
         { max: 90, c: '#4d8a4a' },
-        { max: 100, c: '#2f6f4f' }
+        { max: 100, c: 'var(--ok)' }
       ];
       function scoreColor(s) {
         for (var i = 0; i < SCORE_COLORS.length; i++) { if (s <= SCORE_COLORS[i].max) return SCORE_COLORS[i].c; }

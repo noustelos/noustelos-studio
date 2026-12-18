@@ -5,7 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <meta name="description" content="How the live AI concierge on asksingapore.ai is built — and why the hard part of a travel chatbot is not answering questions, but refusing to make things up." />
   <meta name="robots" content="index, follow, max-image-preview:large" />
-  <meta name="theme-color" content="#ffffff" />
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#1f1d1a" media="(prefers-color-scheme: dark)" />
   <link rel="canonical" href="https://asksingapore.ai/blog/ai-concierge-that-refuses-to-invent.html" />
   <link rel="alternate" hreflang="en" href="https://noustelos.gr/en/blog/concierge-refuses-to-invent/" />
   <link rel="alternate" hreflang="el" href="https://noustelos.gr/el/blog/concierge-refuses-to-invent/" />
@@ -89,7 +90,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="/styles.min.css?v=20260707" />
+  <link rel="stylesheet" href="/styles.min.css?v=20261218" />
 
   <style>
     .ai-lab-main {
@@ -202,7 +203,7 @@
 
     .project-article a.button-primary,
     .project-article a.button-primary:hover,
-    .project-article a.button-primary:focus-visible { color: #ffffff; }
+    .project-article a.button-primary:focus-visible { color: var(--on-cta); }
 
     .project-article a.button-link,
     .project-article a.button-secondary,
@@ -223,7 +224,7 @@
       display: block;
       margin: 0.3rem 0 0;
       padding: clamp(1rem, 2.5vw, 1.35rem);
-      border: 1px solid var(--cta);
+      border: 1px solid var(--frame);
       border-radius: 12px;
       background: var(--surface-light);
       font-size: var(--content-text-size, 18px);
@@ -244,7 +245,7 @@
       justify-items: start;
       margin-top: clamp(2rem, 5vw, 3rem);
       padding: clamp(1.35rem, 3.5vw, 2rem);
-      border: 1px solid var(--cta);
+      border: 1px solid var(--frame);
       border-radius: 14px;
       background: var(--surface-light);
     }
@@ -333,7 +334,7 @@
       display: grid;
       gap: 0.55rem;
       padding: clamp(1.2rem, 3vw, 1.8rem);
-      border: 1px solid var(--cta);
+      border: 1px solid var(--frame);
       border-radius: 14px;
       background: var(--surface-light);
     }
