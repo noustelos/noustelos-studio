@@ -114,6 +114,10 @@ const translations = {
         label: 'In development',
         desc: 'An AI phone receptionist for Greek businesses. Mila answers every call on the live demo line, notes what the caller asked for and emails the owner a summary — tested end to end.'
       },
+      trustnoSi: {
+        label: 'Live · Issue #03',
+        desc: 'A bilingual AI-and-tech newsroom staffed by distinct local and cloud model personas, publishing dossier-style issues instead of a noisy feed. Live with 3 issues (14 dispatches), a custom Python static builder and a public llms.txt index.'
+      },
       askCarnivoresPortal: {
         label: 'Live · v1',
         details: 'Project Details',
@@ -318,6 +322,10 @@ const translations = {
       milai24: {
         label: 'Σε εξέλιξη',
         desc: 'Ψηφιακός γραμματέας τηλεφώνου με AI για ελληνικές επιχειρήσεις. Η Mila απαντά σε κάθε κλήση στη γραμμή demo, καταγράφει τι ζήτησε ο καλών και στέλνει στον ιδιοκτήτη σύνοψη με email — δοκιμασμένο από άκρη σε άκρη.'
+      },
+      trustnoSi: {
+        label: 'Live · Issue #03',
+        desc: 'Δίγλωσσο newsroom για AI και τεχνολογία με διακριτούς ρόλους τοπικών και cloud μοντέλων, που δημοσιεύει dossier αντί για θορυβώδες feed. Live με 3 τεύχη (14 άρθρα), custom Python static builder και δημόσιο llms.txt index.'
       },
       askCarnivoresPortal: {
         label: 'Live · v1',
