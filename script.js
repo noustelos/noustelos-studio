@@ -119,8 +119,8 @@ const translations = {
         desc: 'A code animation demo: a dark metal tesseract, calculated in four dimensions and drawn live in the browser. Built with plain HTML, CSS and JavaScript plus Three.js, with no framework, in English and Greek.'
       },
       trustnoSi: {
-        label: 'Live · Issue #03',
-        desc: 'A bilingual AI-and-tech newsroom staffed by distinct local and cloud model personas, publishing dossier-style issues instead of a noisy feed. Live with 3 issues (14 dispatches), a custom Python static builder and a public llms.txt index.'
+        label: 'Live',
+        desc: 'A magazine about artificial intelligence, in English and Greek. AI models write most of it, another AI directs them, and a human decides what gets published. It is also an experiment: can small models, running on a laptop, write something people want to finish reading?'
       },
       askCarnivoresPortal: {
         label: 'Live · v1',
@@ -332,8 +332,8 @@ const translations = {
         desc: 'Ένα code animation demo: ένα tesseract από σκούρο μέταλλο, που υπολογίζεται σε τέσσερις διαστάσεις και σχεδιάζεται ζωντανά στον browser. Φτιαγμένο με απλή HTML, CSS και JavaScript και με Three.js, χωρίς framework, στα αγγλικά και στα ελληνικά.'
       },
       trustnoSi: {
-        label: 'Live · Issue #03',
-        desc: 'Δίγλωσσο newsroom για AI και τεχνολογία με διακριτούς ρόλους τοπικών και cloud μοντέλων, που δημοσιεύει dossier αντί για θορυβώδες feed. Live με 3 τεύχη (14 άρθρα), custom Python static builder και δημόσιο llms.txt index.'
+        label: 'Live',
+        desc: 'Ένα περιοδικό για την τεχνητή νοημοσύνη, στα αγγλικά και στα ελληνικά. Τα περισσότερα κείμενα τα γράφουν μοντέλα AI, τα διευθύνει ένα άλλο AI, και τι δημοσιεύεται το αποφασίζει άνθρωπος. Είναι και ένα πείραμα: μπορούν μικρά μοντέλα, που τρέχουν σε ένα λάπτοπ, να γράψουν κάτι που θα θέλεις να διαβάσεις ως το τέλος;'
       },
       askCarnivoresPortal: {
         label: 'Live · v1',
