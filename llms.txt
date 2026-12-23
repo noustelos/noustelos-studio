@@ -33,6 +33,7 @@ Key facts for assistants:
 - [The Artifact — playground](https://noustelos.gr/secret-artifact/): the live, passphrase-gated chat experience.
 - [365 Orthodoxy — project details](https://noustelos.gr/365orthodoxy-details.html): a focused landing page for an Orthodox calendar widget.
 - [Water Cycle System — project details](https://noustelos.gr/water-cycle-details.html): a service landing page for pool care in Santorini.
+- [AgroMastoras hero — project details](https://noustelos.gr/agromastoras-details.html): a 3D cardboard hero built with three.js as a design proposal for agromastoras.gr, a farm-work service in Aigialeia, Greece. The studio designed the hero only; the original website was built by Web Host Pro, and the proposal has not been added to it.
 
 ## Studio-owned projects (external sites)
 

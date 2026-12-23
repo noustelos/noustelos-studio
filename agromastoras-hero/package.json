@@ -1,0 +1,16 @@
+{
+  "name": "agromastoras-hero",
+  "version": "1.0.0",
+  "description": "Hero concept for agromastoras.gr by Noustelos Studio",
+  "scripts": {
+    "build": "esbuild src/scene.js --bundle --minify --format=iife --global-name=AgroHero --target=es2021 --outfile=dist/scene.js && npm run standalone",
+    "standalone": "node build-standalone.mjs",
+    "dev": "node dev-server.mjs"
+  },
+  "type": "module",
+  "private": true,
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "three": "^0.188.0"
+  }
+}

@@ -56,7 +56,7 @@ const isExternalOrVirtualUrl = (url) => {
     !trimmed ||
     trimmed.startsWith('#') ||
     trimmed.startsWith('//') ||
-    /^(?:https?:|mailto:|tel:|data:|blob:|javascript:)/i.test(trimmed)
+    /^(?:https?:|mailto:|tel:|viber:|data:|blob:|javascript:)/i.test(trimmed)
   );
 };
 

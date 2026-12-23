@@ -122,6 +122,12 @@ const translations = {
         label: 'Live',
         desc: 'A magazine about artificial intelligence, in English and Greek. AI models write most of it, another AI directs them, and a human decides what gets published. It is also an experiment: can small models, running on a laptop, write something people want to finish reading?'
       },
+      agromastoras: {
+        label: 'Hero concept',
+        desc: 'A 3D cardboard hero designed for agromastoras.gr, a farm-work service in Aigialeia, Greece. The site’s own mascot prunes a lemon tree above the Corinthian Gulf and cuts any dry branch you click. A design proposal for the hero only; the original website is by Web Host Pro.',
+        details: 'Project Details',
+        detailsHref: '/agromastoras-details.html'
+      },
       askCarnivoresPortal: {
         label: 'Live · v1',
         details: 'Project Details',
@@ -334,6 +340,12 @@ const translations = {
       trustnoSi: {
         label: 'Live',
         desc: 'Ένα περιοδικό για την τεχνητή νοημοσύνη, στα αγγλικά και στα ελληνικά. Τα περισσότερα κείμενα τα γράφουν μοντέλα AI, τα διευθύνει ένα άλλο AI, και τι δημοσιεύεται το αποφασίζει άνθρωπος. Είναι και ένα πείραμα: μπορούν μικρά μοντέλα, που τρέχουν σε ένα λάπτοπ, να γράψουν κάτι που θα θέλεις να διαβάσεις ως το τέλος;'
+      },
+      agromastoras: {
+        label: 'Πρόταση hero',
+        desc: 'Ένα τρισδιάστατο χάρτινο hero για το agromastoras.gr, που κάνει αγροτικές εργασίες στην Αιγιάλεια. Η μασκότ του site κλαδεύει μια λεμονιά πάνω από τον Κορινθιακό και κόβει όποιο ξερό κλαδί πατήσεις. Πρόταση σχεδιασμού μόνο για το hero· το αρχικό site είναι της Web Host Pro.',
+        details: 'Λεπτομέρειες Project',
+        detailsHref: '/agromastoras-details-el.html'
       },
       askCarnivoresPortal: {
         label: 'Live · v1',

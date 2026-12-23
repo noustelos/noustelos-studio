@@ -1,0 +1,122 @@
+@font-face{font-family:"Commissioner";font-weight:400 900;font-display:swap;src:url(fonts/commissioner-greek.woff2) format("woff2");unicode-range:U+0370-0377,U+037A-037F,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03FF}
+@font-face{font-family:"Commissioner";font-weight:400 900;font-display:swap;src:url(fonts/commissioner-latin.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+:root{--olive:#3F6B2A;--olive-d:#2B4A1C;--olive-l:#6E9448;--straw:#E3A72F;--straw-l:#F2C766;--earth:#6B4423;--cream:#F6F0E1;--paper:#FBF7EE;--ink:#1F1F1A;--viber:#7360F2;--wa:#128C4B;--edge:#B98F5A;
+  --font:"Commissioner",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --grain:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n' x='0' y='0' width='100%25' height='100%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.55 .8' numOctaves='4' seed='4' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .36 0 0 0 0 .23 0 0 0 0 .1 0 0 0 .62 -.2'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url%28%23n%29'/%3E%3C/svg%3E")}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--font);color:var(--ink);background:var(--paper);-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1180px,100% - 48px);margin-inline:auto}
+
+.hero{position:relative;height:100svh;min-height:640px;max-height:1100px;overflow:hidden;background:#DCE6CF;isolation:isolate}
+.stage,.stage__poster,.stage canvas{position:absolute;inset:0;width:100%;height:100%}
+.stage{z-index:-1}
+.stage__poster{object-fit:cover;object-position:50% 100%}
+.stage canvas{display:block;opacity:0;transition:opacity .5s}
+.stage.is-live canvas{opacity:1}
+
+/* header όπως στο site */
+.top{position:absolute;inset:0 0 auto;z-index:3}
+.top .wrap{display:flex;align-items:center;gap:24px;height:78px}
+.logo{display:flex;align-items:center;gap:11px;flex:none}
+.logo__badge{width:52px;height:52px;border-radius:50%;background:var(--straw);border:2.5px solid var(--ink);overflow:hidden;flex:none;position:relative}
+.logo__badge svg{position:absolute;inset:0;width:100%;height:100%}
+.logo__name{font-weight:900;font-size:1.32rem;letter-spacing:-.02em;line-height:1;display:block}
+.logo__name b{color:var(--olive)}
+.logo__sub{font-size:.72rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--earth);margin-top:4px;display:block}
+.nav{--face:var(--cream);--thick:4px;--cut:polygon(.3% 6%,99.700% 0,100% 95%,0 100%);display:flex;gap:2px;margin-left:auto;padding:.35em .6em .4em;filter:drop-shadow(0 4px 4px rgba(54,38,16,.22))}
+.nav a{padding:.55em .85em;border-radius:999px;font-weight:600;font-size:.95rem;transition:background .2s}
+.nav a:hover{background:rgba(63,107,42,.12)}
+
+/* κοινό χαρτί: πρόσωπο (::before) και πάχος χαρτονιού από κάτω (::after) */
+.ui{position:relative;z-index:2;height:100%;padding:96px 0 84px;display:flex;flex-direction:column;justify-content:center;pointer-events:none}
+.ui a{pointer-events:auto}
+.nav,.card,.ticket,.tab,.sign__board,.sign__ribbon{position:relative;isolation:isolate}
+.nav::before,.nav::after,.card::before,.card::after,.ticket::before,.ticket::after,.tab::before,.tab::after,.sign__board::before,.sign__board::after,.sign__ribbon::before,.sign__ribbon::after{content:"";position:absolute;inset:0;z-index:-1;clip-path:var(--cut);background:var(--grain),var(--face)}
+.nav::after,.card::after,.ticket::after,.tab::after,.sign__board::after,.sign__ribbon::after{z-index:-2;translate:1px var(--thick,4px);background:var(--grain),var(--side,var(--edge))}
+
+.sign{width:min(530px,46vw);rotate:-2.2deg;filter:drop-shadow(0 9px 9px rgba(54,38,16,.3));margin-left:-14px}
+.sign__tag{--face:var(--straw-l);--cut:polygon(1% 8%,99% 0,100% 90%,0 100%);display:block;width:max-content;margin:0 auto -10px;padding:.5em 1.1em .75em;font-weight:800;font-size:.82rem;letter-spacing:.09em;text-transform:uppercase;color:var(--olive-d);z-index:1;rotate:1.2deg}
+.sign__board{--face:var(--cream);--thick:6px;--cut:polygon(0 7%,3% 4%,2.200% 1%,14% 2.200%,27% .6%,43% 2%,61% 0,78% 1.800%,92% .4%,98.500% 3%,97.600% 6%,100% 9%,99% 24%,100% 41%,98.800% 58%,99.700% 76%,98.700% 91%,99.600% 97%,95% 98.400%,83% 97.500%,68% 99.400%,51% 98%,34% 100%,19% 98.300%,6% 99.600%,1.200% 96%,2% 88%,.4% 70%,1.300% 51%,0 33%,1.200% 19%);padding:34px 34px 44px}
+.sign h1{margin:0;font-weight:900;font-size:clamp(2.7rem,5.25vw,4.35rem);line-height:.98;letter-spacing:-.04em;text-shadow:0 1px 0 #fff}
+.sign h1 span,.sign h1 em{display:block;font-style:normal}
+.sign h1 em{color:var(--olive)}
+.sign__ribbon{--face:var(--olive);--side:var(--olive-d);--cut:polygon(0 4%,100% 0,97.200% 50%,99.600% 98%,.6% 100%,3% 52%);margin:-22px auto 0;width:max-content;max-width:100%;padding:.62em 1.9em .72em;color:var(--cream);font-weight:700;font-size:clamp(.98rem,1.45vw,1.18rem);rotate:.8deg;z-index:1}
+
+.menu{display:grid;gap:11px;width:min(384px,36vw);margin:26px 0 0 58px}
+.ticket{--face:var(--cream);--thick:5px;display:flex;align-items:center;gap:.7em;min-height:58px;padding:.4em 1.25em .45em;white-space:nowrap;font-weight:800;font-size:1.16rem;letter-spacing:-.01em;filter:drop-shadow(0 5px 5px rgba(54,38,16,.26));transition:translate .16s,filter .16s}
+.ticket svg{width:1.4em;height:1.4em;flex:none}
+.ticket--call{--face:var(--olive);--side:var(--olive-d);--cut:polygon(.4% 5%,99.400% 0,100% 95%,0 100%);color:#fff;min-height:66px;font-size:1.26rem}
+.ticket--call::before{outline:0}
+.ticket--call b{margin-left:auto;font-weight:700;font-size:1rem;letter-spacing:0;color:var(--straw-l);white-space:nowrap}
+.ticket--call>span::before{content:"";position:absolute;inset:7px 8px;border:1.5px dashed rgba(242,199,102,.75);border-radius:2px;pointer-events:none}
+.ticket--viber{--cut:polygon(0 0,99.600% 6%,99% 100%,.6% 95%)}
+.ticket--viber svg{color:var(--viber)}
+.ticket--wa{--cut:polygon(.5% 6%,100% 0,99.500% 94%,0 100%)}
+.ticket--wa svg{color:var(--wa)}
+.ticket:hover,.tab:hover{translate:0 -3px}
+.ticket:active,.tab:active{translate:0 2px}
+
+.tabs{position:absolute;z-index:2;left:max(24px,(100% - 1180px)/2);bottom:22px;display:flex;gap:12px}
+.tab{--face:var(--cream);--cut:polygon(.8% 4%,99.200% 0,100% 96%,0 100%);--thick:3px;display:inline-flex;align-items:center;gap:.5em;min-height:44px;padding:.3em 1em .35em;font:700 .95rem/1.1 var(--font);color:var(--ink);filter:drop-shadow(0 3px 3px rgba(54,38,16,.26));transition:translate .16s}
+.tab svg{width:1.25em;height:1.25em;color:var(--olive);flex:none}
+.tab--pause{position:absolute;z-index:2;right:max(24px,(100% - 1180px)/2);bottom:22px;border:0;background:none;padding:0;width:44px;justify-content:center;cursor:pointer}
+.tab--pause[hidden]{display:none}
+a:focus-visible,button:focus-visible{outline:3px solid var(--ink);outline-offset:4px;border-radius:3px}
+
+.marquee{background:var(--olive);color:var(--cream);overflow:hidden;border-bottom:3px solid var(--ink);padding:16px 0 20px}
+.marquee__track{display:flex;gap:42px;width:max-content;animation:marq 38s linear infinite;font-weight:800;font-size:clamp(1.2rem,2.4vw,1.7rem)}
+.marquee__track span{display:inline-flex;align-items:center;gap:42px;white-space:nowrap}
+.marquee__track span::after{content:"";width:16px;height:16px;background:var(--straw);border-radius:50% 0;transform:rotate(45deg)}
+@keyframes marq{to{transform:translateX(-50%)}}
+
+@media (max-width:980px){.nav{display:none}}
+@media (max-width:899px) and (max-aspect-ratio:3/2),(max-aspect-ratio:102/100){
+  .wrap{width:min(560px,100% - 32px)}
+  .hero{height:max(100svh,760px);max-height:none}
+  .ui{justify-content:flex-start;padding:80px 0 0}
+  .top .wrap{height:70px}
+  .sign{width:100%;margin:0;rotate:-1.400deg}
+  .sign__board{padding:24px 22px 34px}
+  .sign h1{font-size:clamp(2.35rem,12.200vw,4.300rem)}
+  .sign__ribbon{padding-inline:1.500em;font-size:clamp(.93rem,4vw,1.150rem);margin-top:-18px}
+  .menu{width:100%;margin:16px 0 0;grid-template-columns:1fr 1fr;gap:10px}
+  .ticket{min-height:52px;font-size:1.050rem;padding-inline:1em}
+  .ticket--call{grid-column:1/-1;min-height:60px;font-size:1.200rem}
+  .tabs{left:12px;right:12px;bottom:14px;gap:7px;justify-content:center}
+  .tab{font-size:.82rem;padding-inline:.7em;gap:.35em;white-space:nowrap}
+  .tab--pause{left:auto;right:12px;bottom:68px}
+}
+@media (max-width:385px){.tabs{left:8px;right:8px;gap:5px}.tab{font-size:.76rem;padding-inline:.5em}}
+/* μεγάλες οθόνες */
+@media (min-width:1700px) and (min-height:860px){
+  .sign{width:596px;margin-left:-64px}.sign h1{font-size:4.95rem}.sign__board{padding:40px 40px 50px}.sign__ribbon{font-size:1.3rem}
+  .menu{width:430px;margin-left:12px}.ticket{min-height:66px;font-size:1.28rem}.ticket--call{min-height:74px;font-size:1.4rem}.ticket--call b{font-size:1.12rem}
+}
+/* χαμηλές οθόνες (laptop με μπάρες browser): να μην πέφτουν τα κουμπιά πάνω στα καρτελάκια */
+@media (min-width:900px) and (min-aspect-ratio:103/100) and (min-height:561px) and (max-height:760px),(min-aspect-ratio:3/2) and (min-height:561px) and (max-height:760px){
+  .hero{min-height:560px}
+  .ui{padding:84px 0 76px}
+  .sign h1{font-size:min(clamp(2.7rem,5.25vw,4.35rem),9.600vh)}
+  .sign__board{padding-top:26px;padding-bottom:36px}
+  .menu{width:min(400px,40vw);margin-top:18px;grid-template-columns:1fr 1.140fr;gap:9px}
+  .ticket--call{grid-column:1/-1;min-height:60px}.ticket:not(.ticket--call){min-height:52px;font-size:1.02rem;padding-inline:1em}
+}
+/* κινητό στο πλάι */
+@media (max-height:560px) and (min-aspect-ratio:3/2){
+  .hero{min-height:340px}
+  .top .wrap{height:58px}.logo__badge{width:42px;height:42px}
+  .ui{padding:58px 0 58px}
+  .sign{width:min(330px,42vw);margin-left:0}.sign__tag{display:none}
+  .sign__board{padding:16px 20px 26px}.sign h1{font-size:clamp(1.7rem,4.500vw,2.500rem)}
+  .sign__ribbon{font-size:.82rem;margin-top:-16px;padding-inline:1.400em}
+  .menu{width:min(440px,52vw);margin:12px 0 0;grid-template-columns:1.300fr 1fr 1.150fr;gap:8px}
+  .ticket,.ticket--call{min-height:46px;font-size:.92rem;padding-inline:.8em;gap:.45em}.ticket--call b{display:none}
+  .ticket--call>span::before{inset:4px 5px}
+  .tabs{bottom:8px;gap:8px}.tab{font-size:.8rem}.tab--pause{bottom:8px}
+}
+@media (max-width:520px){.logo__name{font-size:1.150rem}.logo__badge{width:46px;height:46px}}
+@media (prefers-reduced-motion:reduce){.marquee__track{animation:none}.ticket,.tab,.stage canvas{transition:none}}
+/* μέσα στο πλαίσιο της σελίδας project: μόνο το hero, χωρίς δική του κύλιση */
+.embed .hero{min-height:0}.embed .marquee{display:none}.embed body{overflow:hidden}
