@@ -103,6 +103,7 @@ const translations = {
     work: {
       title: 'Selected Work',
       viewProject: 'View Project',
+      reelClose: 'Close',
       askSantorini: {
         label: 'Featured Launch',
         desc: 'A free AI guide for Santorini visitors, designed to answer practical questions about beaches, sunsets, tours, food, transport and what to do today.',
@@ -324,6 +325,7 @@ const translations = {
     work: {
       title: 'Επιλεγμένα Έργα',
       viewProject: 'Δες το Project',
+      reelClose: 'Κλείσιμο',
       askSantorini: {
         label: 'Featured Launch',
         desc: 'Ένας δωρεάν AI οδηγός για επισκέπτες της Σαντορίνης, σχεδιασμένος να απαντά σε πρακτικές ερωτήσεις για παραλίες, ηλιοβασιλέματα, tours, φαγητό, μετακινήσεις και τι να κάνεις σήμερα.',
@@ -1381,4 +1383,34 @@ if (sectionNavLinks.length) {
       el.classList.add('reveal');
       observer.observe(el);
     });
+})();
+
+// Promo reel of a Work card: opens over the page and downloads only on click.
+// Without JS (or <dialog>) the link simply opens the video file.
+(function () {
+  const dialog = document.querySelector('#reel-dialog');
+  if (!dialog || !dialog.showModal) return;
+  const video = dialog.querySelector('video');
+
+  document.querySelectorAll('[data-reel-poster]').forEach(function (link) {
+    link.addEventListener('click', function (event) {
+      if (event.metaKey || event.ctrlKey || event.shiftKey) return;
+      event.preventDefault();
+      if (video.src !== link.href) {
+        video.poster = link.dataset.reelPoster;
+        video.src = link.href;
+      }
+      dialog.showModal();
+      const started = video.play();
+      if (started) started.catch(function () {});
+    });
+  });
+
+  dialog.addEventListener('click', function (event) {
+    if (event.target !== video) dialog.close();
+  });
+  dialog.addEventListener('close', function () {
+    video.pause();
+    video.currentTime = 0;
+  });
 })();

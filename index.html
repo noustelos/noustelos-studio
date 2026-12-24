@@ -160,6 +160,52 @@
       line-height: 1.65;
       color: var(--text-secondary, #4a4a4a);
     }
+
+    /* Promo reel opened from a Work card */
+    .reel-dialog {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      max-width: none;
+      max-height: none;
+      margin: 0;
+      padding: 0;
+      border: 0;
+      overflow: hidden;
+      background: rgba(var(--shadow-rgb), 0.86);
+    }
+    .reel-dialog[open] { display: grid; place-items: center; }
+    .reel-dialog video {
+      display: block;
+      width: min(100vw - 2rem, (100vh - 7.5rem) * 0.5625, 450px);
+      width: min(100vw - 2rem, (100dvh - 7.5rem) * 0.5625, 450px);
+      height: auto;
+      aspect-ratio: 9 / 16;
+      border-radius: 14px;
+    }
+    .reel-close {
+      position: absolute;
+      top: max(0.6rem, env(safe-area-inset-top));
+      right: 0.8rem;
+      display: grid;
+      place-items: center;
+      width: 44px;
+      height: 44px;
+      padding: 0;
+      border: 0;
+      border-radius: 50%;
+      background: var(--cta);
+      color: var(--on-cta);
+      cursor: pointer;
+    }
+    .reel-close:hover { background: var(--cta-hover); }
+    .reel-close:focus-visible { outline: 3px solid var(--on-cta); outline-offset: -6px; }
+    .reel-close svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; }
+    @media (max-height: 500px) {
+      .reel-dialog video { width: min(100vw - 8rem, (100vh - 1.5rem) * 0.5625); }
+    }
+    :root:has(.reel-dialog[open]) { overflow: hidden; }
   </style>
 </head>
 <body>
@@ -251,6 +297,7 @@
               <div class="card-ctas">
                 <a class="button button-link" href="https://asksantorini.ai" target="_blank" rel="noopener" data-i18n="work.viewProject">View Project</a>
                 <a class="button button-link" href="/asksantorini-details.html" data-i18n="work.askSantorini.details" data-i18n-attr="href:work.askSantorini.detailsHref">Project Details</a>
+                <a class="button button-link" href="/assets/works/asksantorini-reel-en.mp4" data-reel-poster="/assets/works/asksantorini-reel-en-poster.webp">Promo Reel</a>
               </div>
             </div>
           </article>
@@ -624,7 +671,12 @@
       </div>
     </div>
 
+    <dialog class="reel-dialog" id="reel-dialog" aria-label="AskSantorini.ai promo reel">
+      <video controls playsinline preload="none" width="720" height="1280"></video>
+      <button class="reel-close" type="button" aria-label="Close" data-i18n-attr="aria-label:work.reelClose"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 2l12 12M14 2L2 14" /></svg></button>
+    </dialog>
+
   <script src="https://unpkg.com/three@0.160.0/build/three.min.js" crossorigin="anonymous"></script>
-  <script src="script.min.js?v=watercycle01"></script>
+  <script src="script.min.js?v=santorinireel01"></script>
 </body>
 </html>
