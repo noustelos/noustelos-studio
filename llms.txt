@@ -32,7 +32,7 @@ Key facts for assistants:
 - [The Artifact — project details](https://noustelos.gr/artifact-details.html): an experimental AI chat playground with switchable personas, a live persona tuner, voice, and long-term memory.
 - [The Artifact — playground](https://noustelos.gr/secret-artifact/): the live, passphrase-gated chat experience.
 - [365 Orthodoxy — project details](https://noustelos.gr/365orthodoxy-details.html): a focused landing page for an Orthodox calendar widget.
-- [Water Cycle System — project details](https://noustelos.gr/water-cycle-details.html): a service landing page for pool care in Santorini.
+- [Water Cycle System — project details](https://noustelos.gr/water-cycle-details.html): the website of a pool and spa care company in Santorini, designed as a pool in cross-section. Static, in English and Greek, with a contact form and an AI chat. The page also has a 24-second vertical promo reel, in English and in Greek.
 - [AgroMastoras hero — project details](https://noustelos.gr/agromastoras-details.html): a 3D cardboard hero built with three.js as a design proposal for agromastoras.gr, a farm-work service in Aigialeia, Greece. The page also has a 25-second vertical promo reel (in Greek) made from the same scene. The studio designed only the hero and the reel, both as proposals; the original website was built by Web Host Pro, and the hero has not been added to it.
 
 ## Studio-owned projects (external sites)

@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <meta name="description" content="High-performance, bilingual (EN/EL) pool & spa landing platform in Santorini — static-first frontend, embedded Gradio AI assistant and a hardened Express API." />
+  <meta name="description" content="The Water Cycle System website in Santorini, designed as a pool in cross-section: static, in English and Greek, with a contact form, AI chat and a 24-second promo reel." />
   <meta name="robots" content="index, follow, max-image-preview:large" />
   <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
   <meta name="theme-color" content="#1f1d1a" media="(prefers-color-scheme: dark)" />
@@ -16,37 +16,47 @@
   <meta property="og:type" content="article" />
   <meta property="og:site_name" content="Noustelos Studio" />
   <meta property="og:title" content="Water Cycle System — Project Details | Noustelos Studio" />
-  <meta property="og:description" content="Water Cycle System — High-Performance Pool & Spa Landing Platform: a static-first, bilingual ecosystem with an embedded Gradio AI assistant, hardened Express API and automated CI/CD." />
+  <meta property="og:description" content="The Water Cycle System website in Santorini, designed as a pool in cross-section: static, in English and Greek, with a contact form, AI chat and a 24-second promo reel." />
   <meta property="og:url" content="https://noustelos.gr/water-cycle-details.html" />
   <meta property="og:image" content="https://noustelos.gr/assets/og/hero-share.png" />
   <meta property="og:image:secure_url" content="https://noustelos.gr/assets/og/hero-share.png" />
   <meta property="og:image:type" content="image/png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
-  <meta property="og:image:alt" content="Water Cycle System — High-Performance Pool & Spa Landing Platform" />
+  <meta property="og:image:alt" content="Water Cycle System — Pool & Spa Care Website" />
   <meta property="og:locale" content="en_US" />
   <meta property="og:locale:alternate" content="el_GR" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:url" content="https://noustelos.gr/water-cycle-details.html" />
   <meta name="twitter:title" content="Water Cycle System — Project Details | Noustelos Studio" />
-  <meta name="twitter:description" content="Water Cycle System — High-Performance Pool & Spa Landing Platform: a static-first, bilingual ecosystem with an embedded Gradio AI assistant, hardened Express API and automated CI/CD." />
+  <meta name="twitter:description" content="The Water Cycle System website in Santorini, designed as a pool in cross-section: static, in English and Greek, with a contact form, AI chat and a 24-second promo reel." />
   <meta name="twitter:image" content="https://noustelos.gr/assets/og/hero-share.png" />
-  <meta name="twitter:image:alt" content="Water Cycle System — High-Performance Pool & Spa Landing Platform" />
+  <meta name="twitter:image:alt" content="Water Cycle System — Pool & Spa Care Website" />
 
-  <!-- Structured data: TechArticle + breadcrumbs -->
+  <!-- Structured data: TechArticle + promo reel + breadcrumbs -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@graph": [
       {
         "@type": "TechArticle",
-        "headline": "Water Cycle System — High-Performance Pool & Spa Landing Platform",
-        "description": "A production-grade, bilingual (EN/EL) marketing and lead-generation platform for a premium pool and spa service provider in Santorini, built as a high-performance static-first ecosystem balancing serverless agility with robust backend security.",
+        "headline": "Water Cycle System — Pool & Spa Care Website",
+        "description": "The Water Cycle System website in Santorini, designed as a pool in cross-section: static, in English and Greek, with a contact form, AI chat and a 24-second promo reel.",
         "url": "https://noustelos.gr/water-cycle-details.html",
         "image": "https://noustelos.gr/assets/og/hero-share.png",
         "inLanguage": "en",
         "author": { "@type": "Person", "name": "Nick Karadimas" },
         "publisher": { "@type": "Organization", "name": "Noustelos Studio", "url": "https://noustelos.gr/" }
+      },
+      {
+        "@type": "VideoObject",
+        "name": "Water Cycle System promo reel",
+        "description": "A 24-second vertical promo reel for Water Cycle System, a pool and spa care company in Santorini. English version.",
+        "thumbnailUrl": "https://noustelos.gr/assets/works/water-cycle-reel-en-poster.webp",
+        "contentUrl": "https://noustelos.gr/assets/works/water-cycle-reel-en.mp4",
+        "uploadDate": "2026-12-24",
+        "duration": "PT24S",
+        "inLanguage": "en"
       },
       {
         "@type": "BreadcrumbList",
@@ -156,6 +166,55 @@
     .project-article strong { color: var(--text-primary); font-weight: 600; }
     .project-article em { color: var(--text-secondary); }
 
+    /* ── Promo reel ────────────────────────────────────────────── */
+    #promo-reel { scroll-margin-top: 1.5rem; }
+    #promo-reel + p { text-wrap: balance; }
+    .reel { display: grid; gap: 1.4rem; margin-top: 1.2rem; }
+    .reel-frame {
+      position: relative;
+      width: 100%;
+      max-width: 320px;
+      margin: 0 auto;
+      aspect-ratio: 9 / 16;
+      overflow: hidden;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: var(--line);
+    }
+    .reel-frame video { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+    .reel-play {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      align-items: flex-end;
+      justify-content: center;
+      padding: 0 0 1.1rem;
+      border: 0;
+      background: none;
+      cursor: pointer;
+    }
+    .reel-play[hidden] { display: none; }
+    .reel-play span {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.55rem;
+      padding: 0.7rem 1.15rem;
+      border-radius: 999px;
+      background: var(--cta);
+      color: var(--on-cta);
+      font: 600 16px/1.2 "Inter", sans-serif;
+      transition: background-color 150ms ease;
+    }
+    .reel-play:hover span { background: var(--cta-hover); }
+    .reel-play:focus-visible { outline: none; }
+    .reel-play:focus-visible span { outline: 3px solid var(--on-cta); outline-offset: -5px; }
+    .reel-play svg { width: 13px; height: 15px; fill: currentColor; }
+    .project-article .reel p { margin-top: 1rem; }
+    @media (min-width: 700px) {
+      .reel { grid-template-columns: 270px minmax(0, 1fr); gap: 2.2rem; align-items: start; }
+      .project-article .reel ul { margin-top: 0; }
+    }
+
     /* ── Closing CTAs ──────────────────────────────────────────── */
     .ai-lab-faq-cta {
       margin-top: clamp(2rem, 5vw, 3rem);
@@ -210,22 +269,48 @@
         <h1 id="watercycle-title">Water Cycle System</h1>
 
         <blockquote class="project-lead">
-          High-Performance Pool &amp; Spa Landing Platform — a production-grade, bilingual (EN/EL) marketing and lead-generation platform for a premium pool and spa service provider in Santorini, balancing serverless agility with robust backend security.
+          The website of a pool and spa care company in Santorini, drawn as a pool in cross-section. The visitor starts at the waterline and goes down to the floor, where the contact form is.
         </blockquote>
 
         <h3>Overview</h3>
-        <p>A production-grade, bilingual (EN/EL) marketing and lead-generation platform for a premium pool and spa service provider in Santorini. Built as a high-performance static-first ecosystem, balancing serverless agility with robust backend security.</p>
+        <p>Water Cycle System builds and maintains pools, jacuzzis, hamams and saunas for villas and hotels in Santorini and the Cyclades. The site was rebuilt in December 2026. It is static, in English and Greek, and it has one goal: that the visitor calls or sends a message.</p>
 
-        <h3>Core Stack</h3>
-        <p>Node.js · Express · Vanilla JS (ES Modules) · Tailwind CSS · Resend API · Hugging Face / Gradio.</p>
-
-        <h3>Technical Highlights</h3>
+        <h3>The design</h3>
         <ul>
-          <li><strong>Frontend</strong> — Zero-framework SPA architecture using ES Modules for sub-second Time-to-Interactive (TTI) on mobile. Includes a custom i18n engine with localStorage persistence and orthographic-aware Greek typography.</li>
-          <li><strong>AI Integration</strong> — Embedded Gradio AI chat assistant, optimized for low latency via a visibility-aware keep-warm ping strategy and deferred loading.</li>
-          <li><strong>Backend</strong> — Hardened Express API featuring strict security middleware (HSTS, X-Content-Type-Options), in-memory rate limiting (sliding window), and robust input sanitization against injection attacks.</li>
-          <li><strong>DevOps</strong> — Automated CI/CD pipeline via GitHub Actions. Supports dual deployment: static hosting via GitHub Pages and high-availability VPS bootstrap (Ubuntu + PM2 + Nginx + UFW).</li>
+          <li><strong>The waterline.</strong> The surface of the water cuts through the headline: the top half stays dry, the bottom half is under water.</li>
+          <li><strong>Depth markers.</strong> On the wall of the pool, markers from 0.90 to 3.00 metres lead to the sections. On phones they move inside the sections.</li>
+          <li><strong>Movement only in the water.</strong> The waterline is the only thing that moves by itself. It stops for visitors who have asked their device for less motion.</li>
         </ul>
+
+        <h3>How it works</h3>
+        <ul>
+          <li><strong>Pages.</strong> Plain HTML, CSS and JavaScript, with no framework. One template and a small build make two pages: English at <code>/</code> and Greek at <code>/el/</code>. The waterline is drawn with WebGL.</li>
+          <li><strong>Contact form.</strong> A separate Cloudflare Worker checks every message, limits repeated attempts and sends it by email. If the Worker does not answer, the visitor’s own email app opens with the message ready.</li>
+          <li><strong>AI chat.</strong> A Gradio assistant on Hugging Face that loads only when the visitor opens it. It gives general information; for prices and availability it sends people to the company.</li>
+          <li><strong>Hosting.</strong> Cloudflare Pages. Every change on the main branch goes live by itself.</li>
+        </ul>
+
+        <h3>Core stack</h3>
+        <p>HTML · CSS · Vanilla JavaScript · WebGL · Node.js build · Cloudflare Pages · Cloudflare Workers · Cloudflare Email Service · Gradio / Hugging Face</p>
+
+        <h3 id="promo-reel">Promo reel</h3>
+        <p>The idea of the site as a vertical video: 24 seconds, with sound. There is one version in English and one in Greek.</p>
+        <div class="reel">
+          <div class="reel-frame">
+            <video controls playsinline preload="none" width="720" height="1280" poster="/assets/works/water-cycle-reel-en-poster.webp" aria-label="Water Cycle System promo reel, 24 seconds, in English">
+              <source src="/assets/works/water-cycle-reel-en.mp4" type="video/mp4" />
+              <a href="/assets/works/water-cycle-reel-en.mp4">Download the promo reel (MP4)</a>
+            </video>
+            <button class="reel-play" type="button" hidden><span><svg viewBox="0 0 13 15" aria-hidden="true"><path d="M0 0l13 7.5L0 15z" /></svg>Play the reel</span></button>
+          </div>
+          <div>
+            <ul>
+              <li><strong>The same dive.</strong> The video starts at the edge of a pool and goes down, with the depth markers of the site counting to 3.00 metres.</li>
+              <li><strong>The services first, the phone last.</strong> Design and construction, maintenance, water analysis, equipment support and the Fluidra partnership. The last five seconds stay on the phone numbers.</li>
+              <li><strong>On the company’s site too.</strong> It opens from a button in the hero of watercyclesystem.gr and, like here, it downloads only when someone presses play.</li>
+            </ul>
+          </div>
+        </div>
 
         <!-- ── Closing CTAs ─────────────────────────────────────── -->
         <div class="ai-lab-faq-cta">
@@ -238,6 +323,20 @@
 
   <script>
     (function () {
+      var reel = document.querySelector('.reel-frame video');
+      var reelPlay = document.querySelector('.reel-play');
+      if (reel && reelPlay) {
+        reel.controls = false;
+        reelPlay.hidden = false;
+        reelPlay.addEventListener('click', function () {
+          reelPlay.hidden = true;
+          reel.controls = true;
+          reel.focus({ preventScroll: true });
+          var started = reel.play();
+          if (started) started.catch(function () {});
+        });
+      }
+
       var navToggle = document.querySelector('.nav-toggle');
       var menu = document.querySelector('#site-menu');
       var langToggle = document.querySelector('.lang-toggle');

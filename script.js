@@ -163,7 +163,8 @@ const translations = {
         alt: 'Water Cycle System project preview',
         desc: 'A service landing page for pool care in Santorini, giving homeowners and businesses a clear view of maintenance options.',
         details: 'Project Details',
-        detailsHref: '/water-cycle-details.html'
+        detailsHref: '/water-cycle-details.html',
+        reelHref: '/water-cycle-details.html#promo-reel'
       }
     },
     domains: {
@@ -383,7 +384,8 @@ const translations = {
         alt: 'Προεπισκόπηση project Water Cycle System',
         desc: 'Service landing page για φροντίδα πισίνας στη Σαντορίνη, δίνοντας σε ιδιοκτήτες και επιχειρήσεις καθαρή εικόνα των υπηρεσιών.',
         details: 'Λεπτομέρειες Project',
-        detailsHref: '/water-cycle-details-el.html'
+        detailsHref: '/water-cycle-details-el.html',
+        reelHref: '/water-cycle-details-el.html#promo-reel'
       }
     },
     domains: {
