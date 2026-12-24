@@ -124,9 +124,10 @@ const translations = {
       },
       agromastoras: {
         label: 'Hero concept',
-        desc: 'A 3D cardboard hero designed for agromastoras.gr, a farm-work service in Aigialeia, Greece. The site’s own mascot prunes a lemon tree above the Corinthian Gulf and cuts any dry branch you click. A design proposal for the hero only; the original website is by Web Host Pro.',
+        desc: 'A 3D cardboard hero designed for agromastoras.gr, a farm-work service in Aigialeia, Greece. The site’s own mascot prunes a lemon tree above the Corinthian Gulf and cuts any dry branch you click. The same scene also became a 25-second promo reel. Both are design proposals; the original website is by Web Host Pro.',
         details: 'Project Details',
-        detailsHref: '/agromastoras-details.html'
+        detailsHref: '/agromastoras-details.html',
+        reelHref: '/agromastoras-details.html#promo-reel'
       },
       askCarnivoresPortal: {
         label: 'Live · v1',
@@ -343,9 +344,10 @@ const translations = {
       },
       agromastoras: {
         label: 'Πρόταση hero',
-        desc: 'Ένα τρισδιάστατο χάρτινο hero για το agromastoras.gr, που κάνει αγροτικές εργασίες στην Αιγιάλεια. Η μασκότ του site κλαδεύει μια λεμονιά πάνω από τον Κορινθιακό και κόβει όποιο ξερό κλαδί πατήσεις. Πρόταση σχεδιασμού μόνο για το hero· το αρχικό site είναι της Web Host Pro.',
+        desc: 'Ένα τρισδιάστατο χάρτινο hero για το agromastoras.gr, που κάνει αγροτικές εργασίες στην Αιγιάλεια. Η μασκότ του site κλαδεύει μια λεμονιά πάνω από τον Κορινθιακό και κόβει όποιο ξερό κλαδί πατήσεις. Από την ίδια σκηνή βγήκε και ένα promo reel 25 δευτερολέπτων. Και τα δύο είναι προτάσεις σχεδιασμού· το αρχικό site είναι της Web Host Pro.',
         details: 'Λεπτομέρειες Project',
-        detailsHref: '/agromastoras-details-el.html'
+        detailsHref: '/agromastoras-details-el.html',
+        reelHref: '/agromastoras-details-el.html#promo-reel'
       },
       askCarnivoresPortal: {
         label: 'Live · v1',

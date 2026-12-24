@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <meta name="description" content="A 3D cardboard hero designed as a proposal for agromastoras.gr, a farm-work service in Aigialeia, Greece. Hero only; the original website is by Web Host Pro." />
+  <meta name="description" content="A 3D cardboard hero and a promo reel, designed as proposals for agromastoras.gr, a farm-work service in Aigialeia, Greece. The original website is by Web Host Pro." />
   <meta name="robots" content="index, follow, max-image-preview:large" />
   <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
   <meta name="theme-color" content="#1f1d1a" media="(prefers-color-scheme: dark)" />
@@ -16,7 +16,7 @@
   <meta property="og:type" content="article" />
   <meta property="og:site_name" content="Noustelos Studio" />
   <meta property="og:title" content="AgroMastoras hero — Project Details | Noustelos Studio" />
-  <meta property="og:description" content="A 3D cardboard hero designed as a proposal for agromastoras.gr, a farm-work service in Aigialeia, Greece. Hero only; the original website is by Web Host Pro." />
+  <meta property="og:description" content="A 3D cardboard hero and a promo reel, designed as proposals for agromastoras.gr, a farm-work service in Aigialeia, Greece. The original website is by Web Host Pro." />
   <meta property="og:url" content="https://noustelos.gr/agromastoras-details.html" />
   <meta property="og:image" content="https://noustelos.gr/assets/og/agromastoras-share.jpg" />
   <meta property="og:image:secure_url" content="https://noustelos.gr/assets/og/agromastoras-share.jpg" />
@@ -29,7 +29,7 @@
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:url" content="https://noustelos.gr/agromastoras-details.html" />
   <meta name="twitter:title" content="AgroMastoras hero — Project Details | Noustelos Studio" />
-  <meta name="twitter:description" content="A 3D cardboard hero designed as a proposal for agromastoras.gr, a farm-work service in Aigialeia, Greece. Hero only; the original website is by Web Host Pro." />
+  <meta name="twitter:description" content="A 3D cardboard hero and a promo reel, designed as proposals for agromastoras.gr, a farm-work service in Aigialeia, Greece. The original website is by Web Host Pro." />
   <meta name="twitter:image" content="https://noustelos.gr/assets/og/agromastoras-share.jpg" />
   <meta name="twitter:image:alt" content="Cardboard diorama: the AgroMastoras character, in a straw hat and green dungarees, waves beside a lemon tree with the sea and a small train behind him" />
 
@@ -41,12 +41,22 @@
       {
         "@type": "Article",
         "headline": "AgroMastoras hero: a 3D cardboard scene for a farm-work service",
-        "description": "A 3D cardboard hero designed as a proposal for agromastoras.gr, a farm-work service in Aigialeia, Greece. Hero only; the original website is by Web Host Pro.",
+        "description": "A 3D cardboard hero and a promo reel, designed as proposals for agromastoras.gr, a farm-work service in Aigialeia, Greece. The original website is by Web Host Pro.",
         "url": "https://noustelos.gr/agromastoras-details.html",
         "image": "https://noustelos.gr/assets/og/agromastoras-share.jpg",
         "inLanguage": "en",
         "author": { "@type": "Person", "name": "Nick Karadimas" },
         "publisher": { "@type": "Organization", "name": "Noustelos Studio", "url": "https://noustelos.gr/" }
+      },
+      {
+        "@type": "VideoObject",
+        "name": "AgroMastoras promo reel",
+        "description": "A 25-second vertical promo reel made from the AgroMastoras cardboard hero scene. A design proposal by Noustelos Studio, in Greek.",
+        "thumbnailUrl": "https://noustelos.gr/assets/works/agromastoras-reel-poster.webp",
+        "contentUrl": "https://noustelos.gr/assets/works/agromastoras-reel.mp4",
+        "uploadDate": "2026-12-24",
+        "duration": "PT25S",
+        "inLanguage": "el"
       },
       {
         "@type": "BreadcrumbList",
@@ -181,6 +191,55 @@
       .hero-live .hint-tap { display: inline; }
     }
 
+    /* ── Promo reel ────────────────────────────────────────────── */
+    #promo-reel { scroll-margin-top: 1.5rem; }
+    #promo-reel + p { text-wrap: balance; }
+    .reel { display: grid; gap: 1.4rem; margin-top: 1.2rem; }
+    .reel-frame {
+      position: relative;
+      width: 100%;
+      max-width: 320px;
+      margin: 0 auto;
+      aspect-ratio: 9 / 16;
+      overflow: hidden;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: var(--line);
+    }
+    .reel-frame video { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+    .reel-play {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      align-items: flex-end;
+      justify-content: center;
+      padding: 0 0 1.1rem;
+      border: 0;
+      background: none;
+      cursor: pointer;
+    }
+    .reel-play[hidden] { display: none; }
+    .reel-play span {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.55rem;
+      padding: 0.7rem 1.15rem;
+      border-radius: 999px;
+      background: var(--cta);
+      color: var(--on-cta);
+      font: 600 16px/1.2 "Inter", sans-serif;
+      transition: background-color 150ms ease;
+    }
+    .reel-play:hover span { background: var(--cta-hover); }
+    .reel-play:focus-visible { outline: none; }
+    .reel-play:focus-visible span { outline: 3px solid var(--on-cta); outline-offset: -5px; }
+    .reel-play svg { width: 13px; height: 15px; fill: currentColor; }
+    .project-article .reel p { margin-top: 1rem; }
+    @media (min-width: 700px) {
+      .reel { grid-template-columns: 270px minmax(0, 1fr); gap: 2.2rem; align-items: start; }
+      .project-article .reel ul { margin-top: 0; }
+    }
+
     /* ── Closing CTAs ──────────────────────────────────────────── */
     .ai-lab-faq-cta {
       margin-top: clamp(2rem, 5vw, 3rem);
@@ -249,7 +308,7 @@
         </blockquote>
 
         <h3>What is ours and what is not</h3>
-        <p>This project is the hero only. The website itself, <a href="https://agromastoras.gr/" target="_blank" rel="noopener noreferrer">agromastoras.gr</a>, was built by <a href="https://webhostpro.gr/" target="_blank" rel="noopener noreferrer">Web Host Pro</a>, and its logo, mascot, colours and slogan come from there. The hero is a proposal: it has not been added to the original site.</p>
+        <p>This project is the hero and a promo reel made from the same scene. The website itself, <a href="https://agromastoras.gr/" target="_blank" rel="noopener noreferrer">agromastoras.gr</a>, was built by <a href="https://webhostpro.gr/" target="_blank" rel="noopener noreferrer">Web Host Pro</a>, and its logo, mascot, colours and slogan come from there. Both are proposals: the hero has not been added to the original site.</p>
 
         <h3>The idea</h3>
         <p>AgroMastoras does farm work around Aigialeia and Diakopto: mowing, pruning, clearing plots, hauling branches. Instead of a generic farm picture, the scene shows one of the jobs the site actually offers. Citrus pruning is on its list, and its own calendar puts it between December and February. So the mastoras is pruning a lemon tree, not picking lemons.</p>
@@ -270,10 +329,30 @@
           <li><strong>Separate framing</strong> for wide screens, tablets, and phones held upright or sideways.</li>
         </ul>
 
+        <h3 id="promo-reel">Promo reel</h3>
+        <p>The same cardboard scene as a vertical video for Reels, Shorts and TikTok: 25 seconds, with sound, in Greek.</p>
+        <div class="reel">
+          <div class="reel-frame">
+            <video controls playsinline preload="none" width="720" height="1280" poster="/assets/works/agromastoras-reel-poster.webp" aria-label="AgroMastoras promo reel, 25 seconds, in Greek">
+              <source src="/assets/works/agromastoras-reel.mp4" type="video/mp4" />
+              <a href="/assets/works/agromastoras-reel.mp4">Download the promo reel (MP4)</a>
+            </video>
+            <button class="reel-play" type="button" hidden><span><svg viewBox="0 0 13 15" aria-hidden="true"><path d="M0 0l13 7.5L0 15z" /></svg>Play the reel</span></button>
+          </div>
+          <div>
+            <ul>
+              <li><strong>One scene, two formats.</strong> The mastoras, the tree and the landscape come straight from the hero. A strimmer, an axe, firewood and a phone were added for the other jobs.</li>
+              <li><strong>The jobs first, the number last.</strong> Mowing, pruning, hauling, firewood, the area he covers and the free estimate. The last four seconds stay on the phone number.</li>
+              <li><strong>Made in code, sound included.</strong> Every frame, the music and the effects are generated. There is no stock footage and there are no recorded samples.</li>
+            </ul>
+            <p>Like the hero, it is a proposal and not an official AgroMastoras advert. The before and after pictures in it are drawn, not photos of a real job.</p>
+          </div>
+        </div>
+
         <h3>Credits</h3>
         <ul>
           <li><strong>Original website, agromastoras.gr</strong> — <a href="https://webhostpro.gr/" target="_blank" rel="noopener noreferrer">Web Host Pro</a></li>
-          <li><strong>Hero concept</strong> — Noustelos Studio, directed by Nick Karadimas and built with an AI coding agent</li>
+          <li><strong>Hero and promo reel</strong> — Noustelos Studio, directed by Nick Karadimas and built with an AI coding agent</li>
           <li><strong>Inspiration</strong> — the cardboard look of <a href="https://codepen.io/editor/grantjenkins/pen/01a27ee4-f7be-7f12-9d32-71c2750cf8e7" target="_blank" rel="noopener noreferrer">Cardboard Chronicles</a> by Grant Jenkins on CodePen. The code and the artwork here were made from scratch.</li>
           <li><strong>Open source</strong> — three.js (MIT) and the Commissioner typeface (SIL Open Font License)</li>
         </ul>
@@ -301,6 +380,21 @@
         live.title = 'Live AgroMastoras hero';
         box.appendChild(live);
         frame.replaceWith(box);
+      }
+
+      // Promo reel: a large play button first, the browser's own controls after it starts.
+      var reel = document.querySelector('.reel-frame video');
+      var reelPlay = document.querySelector('.reel-play');
+      if (reel && reelPlay) {
+        reel.controls = false;
+        reelPlay.hidden = false;
+        reelPlay.addEventListener('click', function () {
+          reelPlay.hidden = true;
+          reel.controls = true;
+          reel.focus({ preventScroll: true });
+          var started = reel.play();
+          if (started) started.catch(function () {});
+        });
       }
 
       var navToggle = document.querySelector('.nav-toggle');

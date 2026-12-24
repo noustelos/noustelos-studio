@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <meta name="description" content="Τρισδιάστατο χάρτινο hero, πρόταση σχεδιασμού για το agromastoras.gr, αγροτικές εργασίες στην Αιγιάλεια. Μόνο το hero· το αρχικό site είναι της Web Host Pro." />
+  <meta name="description" content="Τρισδιάστατο χάρτινο hero και promo reel, προτάσεις σχεδιασμού για το agromastoras.gr, αγροτικές εργασίες στην Αιγιάλεια. Το αρχικό site είναι της Web Host Pro." />
   <meta name="robots" content="index, follow, max-image-preview:large" />
   <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
   <meta name="theme-color" content="#1f1d1a" media="(prefers-color-scheme: dark)" />
@@ -16,7 +16,7 @@
   <meta property="og:type" content="article" />
   <meta property="og:site_name" content="Noustelos Studio" />
   <meta property="og:title" content="AgroMastoras hero — Λεπτομέρειες Project | Noustelos Studio" />
-  <meta property="og:description" content="Τρισδιάστατο χάρτινο hero, πρόταση σχεδιασμού για το agromastoras.gr, αγροτικές εργασίες στην Αιγιάλεια. Μόνο το hero· το αρχικό site είναι της Web Host Pro." />
+  <meta property="og:description" content="Τρισδιάστατο χάρτινο hero και promo reel, προτάσεις σχεδιασμού για το agromastoras.gr, αγροτικές εργασίες στην Αιγιάλεια. Το αρχικό site είναι της Web Host Pro." />
   <meta property="og:url" content="https://noustelos.gr/agromastoras-details-el.html" />
   <meta property="og:image" content="https://noustelos.gr/assets/og/agromastoras-share.jpg" />
   <meta property="og:image:secure_url" content="https://noustelos.gr/assets/og/agromastoras-share.jpg" />
@@ -29,7 +29,7 @@
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:url" content="https://noustelos.gr/agromastoras-details-el.html" />
   <meta name="twitter:title" content="AgroMastoras hero — Λεπτομέρειες Project | Noustelos Studio" />
-  <meta name="twitter:description" content="Τρισδιάστατο χάρτινο hero, πρόταση σχεδιασμού για το agromastoras.gr, αγροτικές εργασίες στην Αιγιάλεια. Μόνο το hero· το αρχικό site είναι της Web Host Pro." />
+  <meta name="twitter:description" content="Τρισδιάστατο χάρτινο hero και promo reel, προτάσεις σχεδιασμού για το agromastoras.gr, αγροτικές εργασίες στην Αιγιάλεια. Το αρχικό site είναι της Web Host Pro." />
   <meta name="twitter:image" content="https://noustelos.gr/assets/og/agromastoras-share.jpg" />
   <meta name="twitter:image:alt" content="Χαρτονένια μακέτα: ο ΑγροΜάστορας με ψάθινο καπέλο και πράσινη σαλοπέτα χαιρετάει δίπλα σε λεμονιά, με τη θάλασσα και ένα μικρό τρένο πίσω του" />
 
@@ -41,12 +41,22 @@
       {
         "@type": "Article",
         "headline": "AgroMastoras hero: μια τρισδιάστατη χάρτινη σκηνή για αγροτικές εργασίες",
-        "description": "Τρισδιάστατο χάρτινο hero, πρόταση σχεδιασμού για το agromastoras.gr, αγροτικές εργασίες στην Αιγιάλεια. Μόνο το hero· το αρχικό site είναι της Web Host Pro.",
+        "description": "Τρισδιάστατο χάρτινο hero και promo reel, προτάσεις σχεδιασμού για το agromastoras.gr, αγροτικές εργασίες στην Αιγιάλεια. Το αρχικό site είναι της Web Host Pro.",
         "url": "https://noustelos.gr/agromastoras-details-el.html",
         "image": "https://noustelos.gr/assets/og/agromastoras-share.jpg",
         "inLanguage": "el",
         "author": { "@type": "Person", "name": "Nick Karadimas" },
         "publisher": { "@type": "Organization", "name": "Noustelos Studio", "url": "https://noustelos.gr/" }
+      },
+      {
+        "@type": "VideoObject",
+        "name": "Promo reel του ΑγροΜάστορα",
+        "description": "Κάθετο promo reel 25 δευτερολέπτων από τη χάρτινη σκηνή του AgroMastoras hero. Πρόταση σχεδιασμού από το Noustelos Studio.",
+        "thumbnailUrl": "https://noustelos.gr/assets/works/agromastoras-reel-poster.webp",
+        "contentUrl": "https://noustelos.gr/assets/works/agromastoras-reel.mp4",
+        "uploadDate": "2026-12-24",
+        "duration": "PT25S",
+        "inLanguage": "el"
       },
       {
         "@type": "BreadcrumbList",
@@ -181,6 +191,55 @@
       .hero-live .hint-tap { display: inline; }
     }
 
+    /* ── Promo reel ────────────────────────────────────────────── */
+    #promo-reel { scroll-margin-top: 1.5rem; }
+    #promo-reel + p { text-wrap: balance; }
+    .reel { display: grid; gap: 1.4rem; margin-top: 1.2rem; }
+    .reel-frame {
+      position: relative;
+      width: 100%;
+      max-width: 320px;
+      margin: 0 auto;
+      aspect-ratio: 9 / 16;
+      overflow: hidden;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: var(--line);
+    }
+    .reel-frame video { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+    .reel-play {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      align-items: flex-end;
+      justify-content: center;
+      padding: 0 0 1.1rem;
+      border: 0;
+      background: none;
+      cursor: pointer;
+    }
+    .reel-play[hidden] { display: none; }
+    .reel-play span {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.55rem;
+      padding: 0.7rem 1.15rem;
+      border-radius: 999px;
+      background: var(--cta);
+      color: var(--on-cta);
+      font: 600 16px/1.2 "Inter", sans-serif;
+      transition: background-color 150ms ease;
+    }
+    .reel-play:hover span { background: var(--cta-hover); }
+    .reel-play:focus-visible { outline: none; }
+    .reel-play:focus-visible span { outline: 3px solid var(--on-cta); outline-offset: -5px; }
+    .reel-play svg { width: 13px; height: 15px; fill: currentColor; }
+    .project-article .reel p { margin-top: 1rem; }
+    @media (min-width: 700px) {
+      .reel { grid-template-columns: 270px minmax(0, 1fr); gap: 2.2rem; align-items: start; }
+      .project-article .reel ul { margin-top: 0; }
+    }
+
     /* ── Closing CTAs ──────────────────────────────────────────── */
     .ai-lab-faq-cta {
       margin-top: clamp(2rem, 5vw, 3rem);
@@ -249,7 +308,7 @@
         </blockquote>
 
         <h3>Τι είναι δικό μας και τι όχι</h3>
-        <p>Το project είναι μόνο το hero. Το ίδιο το site, το <a href="https://agromastoras.gr/" target="_blank" rel="noopener noreferrer">agromastoras.gr</a>, το έφτιαξε η <a href="https://webhostpro.gr/" target="_blank" rel="noopener noreferrer">Web Host Pro</a>, και από εκεί προέρχονται το λογότυπο, η μασκότ, τα χρώματα και το σύνθημα. Το hero είναι πρόταση: δεν έχει μπει στο αρχικό site.</p>
+        <p>Το project είναι το hero και ένα promo reel από την ίδια σκηνή. Το ίδιο το site, το <a href="https://agromastoras.gr/" target="_blank" rel="noopener noreferrer">agromastoras.gr</a>, το έφτιαξε η <a href="https://webhostpro.gr/" target="_blank" rel="noopener noreferrer">Web Host Pro</a>, και από εκεί προέρχονται το λογότυπο, η μασκότ, τα χρώματα και το σύνθημα. Και τα δύο είναι προτάσεις: το hero δεν έχει μπει στο αρχικό site.</p>
 
         <h3>Η ιδέα</h3>
         <p>Ο ΑγροΜάστορας κάνει αγροτικές εργασίες στην Αιγιάλεια και στο Διακοπτό: χορτοκοπή, κλαδέματα, καθαρισμούς οικοπέδων, μεταφορά κλαδιών. Αντί για μια γενική εικόνα αγροκτήματος, η σκηνή δείχνει μια δουλειά που προσφέρει πραγματικά το site. Το κλάδεμα εσπεριδοειδών είναι στη λίστα του, και το δικό του ημερολόγιο το βάζει από Δεκέμβριο ως Φεβρουάριο. Γι’ αυτό ο μάστορας κλαδεύει τη λεμονιά και δεν μαζεύει λεμόνια.</p>
@@ -270,10 +329,30 @@
           <li><strong>Ξεχωριστό κάδρο</strong> για μεγάλες οθόνες, tablet, και κινητό όρθιο ή στο πλάι.</li>
         </ul>
 
+        <h3 id="promo-reel">Promo reel</h3>
+        <p>Η ίδια χάρτινη σκηνή σε κάθετο βίντεο για Reels, Shorts και TikTok: 25 δευτερόλεπτα, με ήχο.</p>
+        <div class="reel">
+          <div class="reel-frame">
+            <video controls playsinline preload="none" width="720" height="1280" poster="/assets/works/agromastoras-reel-poster.webp" aria-label="Promo reel του ΑγροΜάστορα, 25 δευτερόλεπτα">
+              <source src="/assets/works/agromastoras-reel.mp4" type="video/mp4" />
+              <a href="/assets/works/agromastoras-reel.mp4">Κατέβασε το promo reel (MP4)</a>
+            </video>
+            <button class="reel-play" type="button" hidden><span><svg viewBox="0 0 13 15" aria-hidden="true"><path d="M0 0l13 7.5L0 15z" /></svg>Δες το reel</span></button>
+          </div>
+          <div>
+            <ul>
+              <li><strong>Μία σκηνή, δύο μορφές.</strong> Ο μάστορας, το δέντρο και το τοπίο είναι του hero. Για τις υπόλοιπες δουλειές προστέθηκαν ένα χορτοκοπτικό, ένα τσεκούρι, καυσόξυλα και ένα κινητό.</li>
+              <li><strong>Πρώτα οι δουλειές, στο τέλος το τηλέφωνο.</strong> Χορτοκοπή, κλαδέματα, μεταφορά κλαδιών, καυσόξυλα, η περιοχή και η δωρεάν εκτίμηση. Τα τελευταία τέσσερα δευτερόλεπτα μένουν στο τηλέφωνο.</li>
+              <li><strong>Από κώδικα, μαζί με τον ήχο.</strong> Κάθε καρέ, η μουσική και τα εφέ βγαίνουν από κώδικα. Δεν υπάρχουν έτοιμα πλάνα ούτε ηχογραφημένα δείγματα.</li>
+            </ul>
+            <p>Όπως και το hero, είναι πρόταση και όχι επίσημη διαφήμιση του ΑγροΜάστορα. Οι εικόνες πριν και μετά μέσα στο βίντεο είναι ζωγραφιστές, όχι φωτογραφίες από πραγματική δουλειά.</p>
+          </div>
+        </div>
+
         <h3>Credits</h3>
         <ul>
           <li><strong>Αρχικό site, agromastoras.gr</strong> — <a href="https://webhostpro.gr/" target="_blank" rel="noopener noreferrer">Web Host Pro</a></li>
-          <li><strong>Σχεδιασμός hero</strong> — Noustelos Studio, σε διεύθυνση του Nick Karadimas και υλοποίηση από AI coding agent</li>
+          <li><strong>Σχεδιασμός hero και promo reel</strong> — Noustelos Studio, σε διεύθυνση του Nick Karadimas και υλοποίηση από AI coding agent</li>
           <li><strong>Έμπνευση</strong> — η χάρτινη αισθητική του <a href="https://codepen.io/editor/grantjenkins/pen/01a27ee4-f7be-7f12-9d32-71c2750cf8e7" target="_blank" rel="noopener noreferrer">Cardboard Chronicles</a> (Grant Jenkins, CodePen). Ο κώδικας και τα σχέδια εδώ έγιναν από την αρχή.</li>
           <li><strong>Ανοιχτός κώδικας</strong> — three.js (MIT) και η γραμματοσειρά Commissioner (SIL Open Font License)</li>
         </ul>
@@ -301,6 +380,21 @@
         live.title = 'Το hero του AgroMastoras, ζωντανά';
         box.appendChild(live);
         frame.replaceWith(box);
+      }
+
+      // Promo reel: a large play button first, the browser's own controls after it starts.
+      var reel = document.querySelector('.reel-frame video');
+      var reelPlay = document.querySelector('.reel-play');
+      if (reel && reelPlay) {
+        reel.controls = false;
+        reelPlay.hidden = false;
+        reelPlay.addEventListener('click', function () {
+          reelPlay.hidden = true;
+          reel.controls = true;
+          reel.focus({ preventScroll: true });
+          var started = reel.play();
+          if (started) started.catch(function () {});
+        });
       }
 
       var navToggle = document.querySelector('.nav-toggle');
