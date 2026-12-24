@@ -140,6 +140,8 @@ const translations = {
         label: 'Live · v0',
         details: 'Project Details',
         detailsHref: '/askcarnivore-details.html',
+        reelHref: '/assets/works/askcarnivore-reel-en.mp4',
+        reelPoster: '/assets/works/askcarnivore-reel-en-poster.webp',
         desc: 'A switchboard for the carnivore-diet community — ask in plain language and get routed to the video that already answers it, rather than to a generated answer. Live and answering from a curated index of 19 topics; the scanner has no scheduler yet and the index is still growing.'
       },
       artifact: {
@@ -362,6 +364,8 @@ const translations = {
         label: 'Live · v0',
         details: 'Λεπτομέρειες Project',
         detailsHref: '/askcarnivore-details-el.html',
+        reelHref: '/assets/works/askcarnivore-reel-el.mp4',
+        reelPoster: '/assets/works/askcarnivore-reel-el-poster.webp',
         desc: 'Ένας κόμβος δρομολόγησης για την carnivore κοινότητα — ρωτάς με απλά λόγια και δρομολογείσαι στο βίντεο που ήδη απαντά, αντί σε μια παραγόμενη απάντηση. Live και απαντά από curated index 19 θεμάτων· ο scanner δεν τρέχει ακόμα προγραμματισμένα και το index μεγαλώνει.'
       },
       artifact: {
@@ -1396,6 +1400,7 @@ if (sectionNavLinks.length) {
     link.addEventListener('click', function (event) {
       if (event.metaKey || event.ctrlKey || event.shiftKey) return;
       event.preventDefault();
+      dialog.setAttribute('aria-label', link.dataset.reelTitle + ' promo reel');
       if (video.src !== link.href) {
         video.poster = link.dataset.reelPoster;
         video.src = link.href;
