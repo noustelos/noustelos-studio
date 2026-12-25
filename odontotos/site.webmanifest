@@ -1,0 +1,17 @@
+{
+  "name": "Οδοντωτός Σιδηρόδρομος — Φαράγγι Βουραϊκού",
+  "short_name": "Οδοντωτός",
+  "description": "Η ιστορική διαδρομή του Οδοντωτού από το Διακοπτό στα Καλάβρυτα, μέσα στο Φαράγγι του Βουραϊκού.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F4FAF8",
+  "theme_color": "#0A5A51",
+  "lang": "el",
+  "icons": [
+    { "src": "assets/favicon-192x192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "assets/favicon-512x512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "assets/apple-touch-icon.png", "sizes": "180x180", "type": "image/png" }
+  ]
+}

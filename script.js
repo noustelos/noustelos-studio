@@ -123,6 +123,11 @@ const translations = {
         label: 'Live',
         desc: 'A magazine about artificial intelligence, in English and Greek. AI models write most of it, another AI directs them, and a human decides what gets published. It is also an experiment: can small models, running on a laptop, write something people want to finish reading?'
       },
+      odontotos: {
+        label: 'Design proposal',
+        desc: 'A full redesign proposal for odontotos.gr, the site about the historic Diakopto–Kalavryta rack railway in Greece. You fly over the Vouraikos gorge on real satellite imagery, stop by stop, with films shot on the line. Five pages, in Greek and English. This is our proposal; the current website is by Web Host Pro (webhostpro.gr).',
+        href: '/odontotos/?lang=en'
+      },
       agromastoras: {
         label: 'Hero concept',
         desc: 'A 3D cardboard hero designed for agromastoras.gr, a farm-work service in Aigialeia, Greece. The site’s own mascot prunes a lemon tree above the Corinthian Gulf and cuts any dry branch you click. The same scene also became a 25-second promo reel. Both are design proposals; the original website is by Web Host Pro.',
@@ -346,6 +351,11 @@ const translations = {
       trustnoSi: {
         label: 'Live',
         desc: 'Ένα περιοδικό για την τεχνητή νοημοσύνη, στα αγγλικά και στα ελληνικά. Τα περισσότερα κείμενα τα γράφουν μοντέλα AI, τα διευθύνει ένα άλλο AI, και τι δημοσιεύεται το αποφασίζει άνθρωπος. Είναι και ένα πείραμα: μπορούν μικρά μοντέλα, που τρέχουν σε ένα λάπτοπ, να γράψουν κάτι που θα θέλεις να διαβάσεις ως το τέλος;'
+      },
+      odontotos: {
+        label: 'Πρόταση σχεδιασμού',
+        desc: 'Πρόταση για πλήρη επανασχεδιασμό του odontotos.gr, του site για τον ιστορικό Οδοντωτό Διακοπτού–Καλαβρύτων. Πετάς πάνω από το φαράγγι του Βουραϊκού με αληθινή δορυφορική εικόνα, από στάση σε στάση, και βλέπεις βίντεο τραβηγμένα πάνω στη γραμμή. Πέντε σελίδες, στα ελληνικά και στα αγγλικά. Αυτή είναι η δική μας πρόταση· το σημερινό site είναι της Web Host Pro (webhostpro.gr).',
+        href: '/odontotos/?lang=el'
       },
       agromastoras: {
         label: 'Πρόταση hero',
