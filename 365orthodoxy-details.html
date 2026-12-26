@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <meta name="description" content="365orthodoxy — Premium Spiritual Content Engine: a high-performance, Jamstack web widget delivering Orthodox liturgical data with a minimalist glassmorphic UI, built backend-less on Vanilla HTML/CSS/JS and deployed to the edge." />
+  <meta name="description" content="365orthodoxy is a digital Orthodox calendar: whose name day it is, the saint of the day and a passage, in Greek and English. How it was built, with an 18-second promo reel." />
   <meta name="robots" content="index, follow, max-image-preview:large" />
   <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
   <meta name="theme-color" content="#1f1d1a" media="(prefers-color-scheme: dark)" />
@@ -16,37 +16,47 @@
   <meta property="og:type" content="article" />
   <meta property="og:site_name" content="Noustelos Studio" />
   <meta property="og:title" content="365orthodoxy — Project Details | Noustelos Studio" />
-  <meta property="og:description" content="365orthodoxy — Premium Spiritual Content Engine: a high-performance, Jamstack web widget for Orthodox liturgical data, built backend-less on Vanilla HTML/CSS/JS and deployed to the edge." />
+  <meta property="og:description" content="365orthodoxy is a digital Orthodox calendar: whose name day it is, the saint of the day and a passage, in Greek and English. How it was built, with an 18-second promo reel." />
   <meta property="og:url" content="https://noustelos.gr/365orthodoxy-details.html" />
   <meta property="og:image" content="https://noustelos.gr/assets/og/hero-share.png" />
   <meta property="og:image:secure_url" content="https://noustelos.gr/assets/og/hero-share.png" />
   <meta property="og:image:type" content="image/png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
-  <meta property="og:image:alt" content="365orthodoxy — Premium Spiritual Content Engine" />
+  <meta property="og:image:alt" content="365orthodoxy — Digital Orthodox Calendar" />
   <meta property="og:locale" content="en_US" />
   <meta property="og:locale:alternate" content="el_GR" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:url" content="https://noustelos.gr/365orthodoxy-details.html" />
   <meta name="twitter:title" content="365orthodoxy — Project Details | Noustelos Studio" />
-  <meta name="twitter:description" content="365orthodoxy — Premium Spiritual Content Engine: a high-performance, Jamstack web widget for Orthodox liturgical data, built backend-less on Vanilla HTML/CSS/JS and deployed to the edge." />
+  <meta name="twitter:description" content="365orthodoxy is a digital Orthodox calendar: whose name day it is, the saint of the day and a passage, in Greek and English. How it was built, with an 18-second promo reel." />
   <meta name="twitter:image" content="https://noustelos.gr/assets/og/hero-share.png" />
-  <meta name="twitter:image:alt" content="365orthodoxy — Premium Spiritual Content Engine" />
+  <meta name="twitter:image:alt" content="365orthodoxy — Digital Orthodox Calendar" />
 
-  <!-- Structured data: TechArticle + breadcrumbs -->
+  <!-- Structured data: TechArticle + promo reel + breadcrumbs -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@graph": [
       {
         "@type": "TechArticle",
-        "headline": "365orthodoxy — Premium Spiritual Content Engine",
-        "description": "A high-performance, Jamstack-based web widget delivering Orthodox liturgical data with a minimalist, high-end aesthetic — engineered for instant load times and zero-maintenance operation.",
+        "headline": "365orthodoxy — Digital Orthodox Calendar",
+        "description": "365orthodoxy is a digital Orthodox calendar: whose name day it is, the saint of the day and a passage, in Greek and English. How it was built, with an 18-second promo reel.",
         "url": "https://noustelos.gr/365orthodoxy-details.html",
         "image": "https://noustelos.gr/assets/og/hero-share.png",
         "inLanguage": "en",
         "author": { "@type": "Person", "name": "Nick Karadimas" },
         "publisher": { "@type": "Organization", "name": "Noustelos Studio", "url": "https://noustelos.gr/" }
+      },
+      {
+        "@type": "VideoObject",
+        "name": "365orthodoxy promo reel",
+        "description": "An 18-second vertical promo reel for 365orthodoxy, a digital Orthodox calendar. English version, silent.",
+        "thumbnailUrl": "https://noustelos.gr/assets/works/365orthodoxy-reel-en-poster.webp",
+        "contentUrl": "https://noustelos.gr/assets/works/365orthodoxy-reel-en.mp4",
+        "uploadDate": "2026-12-26T09:49:38+02:00",
+        "duration": "PT18S",
+        "inLanguage": "en"
       },
       {
         "@type": "BreadcrumbList",
@@ -133,15 +143,6 @@
       color: var(--text-primary);
     }
 
-    .project-article h4 {
-      margin: 1.3rem 0 0;
-      font-family: "Space Grotesk", sans-serif;
-      font-size: 1.02rem;
-      font-weight: 600;
-      letter-spacing: 0.02em;
-      color: var(--text-primary);
-    }
-
     .project-article p {
       margin: 0;
       font-size: var(--content-text-size, 18px);
@@ -164,28 +165,55 @@
 
     .project-article strong { color: var(--text-primary); font-weight: 600; }
     .project-article em { color: var(--text-secondary); }
-    .project-article code {
-      font-family: "SFMono-Regular", ui-monospace, Menlo, Consolas, monospace;
-      font-size: 0.88em;
-      padding: 0.08em 0.36em;
-      background: var(--surface-light);
+
+    /* ── Promo reel ────────────────────────────────────────────── */
+    #promo-reel { scroll-margin-top: 1.5rem; }
+    #promo-reel + p { text-wrap: balance; }
+    .reel { display: grid; gap: 1.4rem; margin-top: 1.2rem; }
+    .reel-frame {
+      position: relative;
+      width: 100%;
+      max-width: 320px;
+      margin: 0 auto;
+      aspect-ratio: 9 / 16;
+      overflow: hidden;
       border: 1px solid var(--line);
-      border-radius: 6px;
-      color: var(--text-primary);
+      border-radius: 14px;
+      background: var(--line);
     }
-
-    .project-highlight {
-      display: grid;
-      gap: 0.4rem;
-      margin-top: 1.25rem;
-      padding-top: 1.25rem;
-      border-top: 1px solid var(--line);
+    .reel-frame video { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+    .reel-play {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      align-items: flex-end;
+      justify-content: center;
+      padding: 0 0 1.1rem;
+      border: 0;
+      background: none;
+      cursor: pointer;
     }
-
-    .project-highlight:first-of-type {
-      margin-top: 0.4rem;
-      padding-top: 0;
-      border-top: 0;
+    .reel-play[hidden] { display: none; }
+    .reel-play span {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.55rem;
+      padding: 0.7rem 1.15rem;
+      border-radius: 999px;
+      background: var(--cta);
+      color: var(--on-cta);
+      font: 600 16px/1.2 "Inter", sans-serif;
+      transition: background-color 150ms ease;
+    }
+    .reel-play:hover span { background: var(--cta-hover); }
+    .reel-play:focus-visible { outline: none; }
+    .reel-play:focus-visible span { outline: 3px solid var(--on-cta); outline-offset: -5px; }
+    .reel-play svg { width: 13px; height: 15px; fill: currentColor; }
+    .project-article .reel p { margin-top: 1rem; }
+    .project-article h3 + p + p { margin-top: 0.9rem; }
+    @media (min-width: 700px) {
+      .reel { grid-template-columns: 270px minmax(0, 1fr); gap: 2.2rem; align-items: start; }
+      .project-article .reel ul { margin-top: 0; }
     }
 
     /* ── Closing CTAs ──────────────────────────────────────────── */
@@ -242,31 +270,56 @@
         <h1 id="orthodoxy-title">365orthodoxy</h1>
 
         <blockquote class="project-lead">
-          Premium Spiritual Content Engine — a high-performance, Jamstack-based web widget that delivers Orthodox liturgical data with a minimalist, high-end aesthetic, engineered for instant load times and zero-maintenance operation.
+          A digital Orthodox calendar that answers one simple question every day: whose name day is it today? With it come the saint of the day and a passage from Holy Scripture or the Church Fathers.
         </blockquote>
 
         <h3>Overview</h3>
-        <p>365orthodoxy is a high-performance, Jamstack-based web widget designed to deliver Orthodox liturgical data with a minimalist, high-end aesthetic. It is engineered for instant load times and zero-maintenance operation.</p>
+        <p>365orthodoxy is a studio project. It has two parts: the widget with the calendar, and 365orthodoxy.com, the site that presents it. In December 2026 the site was redesigned, the content was checked from the start and an English edition was added.</p>
+        <p>The widget already runs in the browser, and visitors can try it inside the site. The app for iPhone and Android is in development and has not been released. Anyone who wants to know when it is out can leave an email address.</p>
 
-        <h3>Technical Architecture</h3>
+        <h3>What the widget shows</h3>
         <ul>
-          <li><strong>Core</strong> — Backend-less, static-first architecture for maximum speed and security.</li>
-          <li><strong>Tech Stack</strong> — Pure Vanilla <code>HTML5</code>, <code>CSS3</code>, and <code>ES6+</code> JavaScript. No bloated frameworks or heavy dependencies.</li>
-          <li><strong>Data Layer</strong> — Decentralized JSON-based data structure (12 monthly files + extra content repository).</li>
-          <li><strong>Frontend</strong> — Custom-built glassmorphic UI, utilizing CSS Custom Properties and Flexbox/Grid for fluid responsiveness across iOS, Android, and tablets.</li>
-          <li><strong>Deployment</strong> — Optimized for edge deployment (Cloudflare Pages/Workers) with PWA-ready service workers for offline caching.</li>
+          <li><strong>Whose name day it is.</strong> The names come first and the feast sits under them, for today and for tomorrow.</li>
+          <li><strong>A passage.</strong> The original Greek with all its accents. A switch shows the translation, in English here and in modern Greek in the Greek edition.</li>
+          <li><strong>Every day of the year.</strong> Search by name or by date, from 2024 to four years ahead.</li>
+          <li><strong>Sun and moon.</strong> Sunrise and sunset for 93 towns and islands of Greece and Cyprus, and the phase of the moon.</li>
         </ul>
 
-        <h3>Key Features for Integration</h3>
+        <h3>How it works</h3>
         <ul>
-          <li><strong>Architecture-Ready</strong> — Clean code separation; logic, styling, and data are strictly decoupled.</li>
-          <li><strong>Native Functionality</strong> — Includes real-time search, Gregorian/Julian date filtering, and Wikipedia-linked biographical metadata.</li>
-          <li><strong>White-Label / Customization</strong> — Modular CSS/Config system for easy branding or aesthetic skinning.</li>
+          <li><strong>Movable feasts.</strong> Easter and the feasts that depend on it are calculated, so the calendar needs no new data each year.</li>
+          <li><strong>Search made for Greek names.</strong> It finds a name without accents, in another case ending or as a nickname. In English it takes Latin letters: “Nikos” and “Nicholas” lead to the same feast.</li>
+          <li><strong>Texts from sources.</strong> The 384 passages of the feasts were compared one by one with published texts. A name is listed only if at least two of three published name-day lists have it.</li>
+          <li><strong>Widget.</strong> Built with Flutter, with shared code for web, iPhone and Android. The data are JSON files inside the widget, with no database.</li>
+          <li><strong>Site.</strong> Plain HTML, CSS and JavaScript, with no framework, in Greek, ancient Greek and English. Emails for the launch list are stored in Cloudflare D1, through a Pages Function.</li>
+          <li><strong>Hosting.</strong> Cloudflare Pages. Every change to the main branch goes live by itself.</li>
         </ul>
+
+        <h3>Core stack</h3>
+        <p>Flutter · Dart · HTML · CSS · Vanilla JavaScript · JSON · Cloudflare Pages · Pages Functions · Cloudflare D1 · Playwright</p>
+
+        <h3 id="promo-reel">Promo reel</h3>
+        <p>The calendar as a vertical video: 18 seconds, silent. There is one version in English and one in Greek.</p>
+        <div class="reel">
+          <div class="reel-frame">
+            <video controls playsinline preload="none" width="720" height="1280" poster="/assets/works/365orthodoxy-reel-en-poster.webp" aria-label="365orthodoxy promo reel, 18 seconds, in English, silent">
+              <source src="/assets/works/365orthodoxy-reel-en.mp4" type="video/mp4" />
+              <a href="/assets/works/365orthodoxy-reel-en.mp4">Download the promo reel (MP4)</a>
+            </video>
+            <button class="reel-play" type="button" hidden><span><svg viewBox="0 0 13 15" aria-hidden="true"><path d="M0 0l13 7.5L0 15z" /></svg>Play the reel</span></button>
+          </div>
+          <div>
+            <ul>
+              <li><strong>It opens with the question.</strong> “Whose name day is it today?”, with the answer on the lock screen, for Holy Theophany.</li>
+              <li><strong>The widgets of the app.</strong> Small and medium on iPhone and Android, and the lock screen on iPhone. They are the design of the app in development, so the video ends by saying it is coming soon.</li>
+              <li><strong>Drawn with code.</strong> An HTML page captured frame by frame into a video. The same reel opens on the home page of 365orthodoxy.com.</li>
+            </ul>
+          </div>
+        </div>
 
         <!-- ── Closing CTAs ─────────────────────────────────────── -->
         <div class="ai-lab-faq-cta">
-          <a class="button button-link" href="https://365orthodoxy.com/" target="_blank" rel="noopener">Visit 365orthodoxy.com</a>
+          <a class="button button-link" href="https://365orthodoxy.com/en" target="_blank" rel="noopener">Visit 365orthodoxy.com</a>
           <a class="button button-link" href="/index.html#work">Back to Work</a>
         </div>
       </article>
@@ -275,6 +328,20 @@
 
   <script>
     (function () {
+      var reel = document.querySelector('.reel-frame video');
+      var reelPlay = document.querySelector('.reel-play');
+      if (reel && reelPlay) {
+        reel.controls = false;
+        reelPlay.hidden = false;
+        reelPlay.addEventListener('click', function () {
+          reelPlay.hidden = true;
+          reel.controls = true;
+          reel.focus({ preventScroll: true });
+          var started = reel.play();
+          if (started) started.catch(function () {});
+        });
+      }
+
       var navToggle = document.querySelector('.nav-toggle');
       var menu = document.querySelector('#site-menu');
       var langToggle = document.querySelector('.lang-toggle');

@@ -163,9 +163,13 @@ const translations = {
       },
       project1: {
         alt: '365orthodoxy project preview',
-        desc: 'A focused landing page for an Orthodox calendar widget, helping visitors understand the product and its daily value quickly.',
+        label: 'Live',
+        desc: 'A daily calendar of the Orthodox Church: whose name day it is, which saint is honoured, and a passage from Holy Scripture or the Church Fathers, in the original Greek with a translation. The site and the web widget are live in Greek and English. The phone app is in development.',
+        href: 'https://365orthodoxy.com/en',
         details: 'Project Details',
-        detailsHref: '/365orthodoxy-details.html'
+        detailsHref: '/365orthodoxy-details.html',
+        reelHref: '/assets/works/365orthodoxy-reel-en.mp4',
+        reelPoster: '/assets/works/365orthodoxy-reel-en-poster.webp'
       },
       project8: {
         alt: 'Water Cycle System project preview',
@@ -392,9 +396,13 @@ const translations = {
       },
       project1: {
         alt: 'Προεπισκόπηση project 365orthodoxy',
-        desc: 'Στοχευμένο landing page για Orthodox calendar widget, ώστε οι επισκέπτες να καταλαβαίνουν γρήγορα το προϊόν και την καθημερινή του αξία.',
+        label: 'Live',
+        desc: 'Ένα ψηφιακό εορτολόγιο για κάθε μέρα: ποιος γιορτάζει, ποιον άγιο τιμά η Εκκλησία και ένα απόσπασμα από την Αγία Γραφή ή τους Πατέρες, στα αρχαία και με μετάφραση. Το site και το web widget είναι live, στα ελληνικά και στα αγγλικά. Η εφαρμογή για κινητά είναι σε εξέλιξη.',
+        href: 'https://365orthodoxy.com/',
         details: 'Λεπτομέρειες Project',
-        detailsHref: '/365orthodoxy-details-el.html'
+        detailsHref: '/365orthodoxy-details-el.html',
+        reelHref: '/assets/works/365orthodoxy-reel-el.mp4',
+        reelPoster: '/assets/works/365orthodoxy-reel-el-poster.webp'
       },
       project8: {
         alt: 'Προεπισκόπηση project Water Cycle System',
